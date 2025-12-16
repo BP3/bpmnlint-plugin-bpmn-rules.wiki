@@ -1,0 +1,1 @@
+This page has details for developing new rules.
