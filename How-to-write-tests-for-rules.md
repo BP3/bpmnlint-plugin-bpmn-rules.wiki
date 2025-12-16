@@ -1,0 +1,1 @@
+This page has details of how to write tests for rules.
