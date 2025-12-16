@@ -1,6 +1,6 @@
 # Linting for Camunda BPMN files
 
-- How to write new rules
+- [How to write new rules](How-to-write-new-rules)
 - How to write tests for rules
 
 ## The BP3 rules
