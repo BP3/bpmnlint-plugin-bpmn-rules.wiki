@@ -2,7 +2,7 @@
 
 ## For Users
 
-- [Getting Started]()
+- [Getting Started](Recommended-.bpmnlintrc-settings-for-getting-started)
   - Predefined rulesets
 - [Advanced rule selection](Advanced-settings-for-.bpmnlintrc-file)
 
