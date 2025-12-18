@@ -12,6 +12,13 @@
 - [How to write tests for rules](How-to-write-tests-for-rules)
 
 # The BP3 rules
+May want to sub-divide these rules into groups!
+
+## Validating names
+## Validating IDs
+## Validating connections
+## Validating worker tasks
+## Miscellaneous
 
 - `no-job-worker-user-task-implementation-type`
 - `user-task-without-assignment-details`
