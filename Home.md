@@ -1,9 +1,17 @@
 # Linting for Camunda BPMN files
 
+## For Users
+
+- Getting Started
+  - Predefined rulesets
+- Advanced rule selection
+
+## For Rule Developers
+
 - [How to write new rules](How-to-write-new-rules)
 - [How to write tests for rules](How-to-write-tests-for-rules)
 
-## The BP3 rules
+# The BP3 rules
 
 - `no-job-worker-user-task-implementation-type`
 - `user-task-without-assignment-details`
