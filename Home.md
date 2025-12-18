@@ -2,9 +2,9 @@
 
 ## For Users
 
-- Getting Started
+- [Getting Started]()
   - Predefined rulesets
-- Advanced rule selection
+- [Advanced rule selection](Advanced-settings-for-.bpmnlintrc-file)
 
 ## For Rule Developers
 
