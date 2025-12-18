@@ -2,8 +2,8 @@ Initial `.bpmnlintrc` file
 
 ```json
 {
-  "activity-with-default-id": "Error",
-  "event-with-default-id": "Off"
+  "artifact-with-default-id": "error",
+  "event-with-default-id": "off"
 }
 ```
 
