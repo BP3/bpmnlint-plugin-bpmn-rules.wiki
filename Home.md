@@ -8,8 +8,8 @@
 
 ## For Rule Developers
 
-- [How to write new rules](How-to-write-new-rules)
-- [How to write tests for rules](How-to-write-tests-for-rules)
+- [How to write new rules for this package](How-to-write-new-rules)
+- [How to write tests for rules in this package](How-to-write-tests-for-rules)
 
 # The BP3 rules
 May want to sub-divide these rules into groups!
