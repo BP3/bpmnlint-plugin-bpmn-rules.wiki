@@ -36,11 +36,14 @@ individual rules for each element type so that you can apply them in the way(s) 
 - `artifact-with-default-id`
 
 ## Validating connections
+
+- `exclusive-gateway-has-default-flow`
+
 ## Validating worker tasks
-## Miscellaneous
 
 - `no-job-worker-user-task-implementation-type`
 - `user-task-without-assignment-details`
-- `artifact-with-default-id`
-- `exclusive-gateway-has-default-flow`
+
+## Miscellaneous
+
 - `variable-name-with-invalid-character`
