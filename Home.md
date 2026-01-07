@@ -23,7 +23,7 @@ Although we tried to have a rule that 'might' suit everyone (see `artifact--with
 what we eventually realised is that there is no one-size-fits-all here. So, instead we have provided 
 individual rules for each element type so that you can apply them in the way(s) that work for you.
 
-- `event-withdefault-id`
+- `event-with-default-id`
 - `gateway-with-default-id`
 - `lane-with-default-id`
 - `participant-with-default-id`
