@@ -19,7 +19,7 @@ May want to sub-divide these rules into groups!
 - `variable-name-with-invalid-character`
 
 ## Validating IDs
-Although we tried to have a rule that 'might' suit everyone (see `artifact--with-default-id` below)
+Although we tried to have a rule that 'might' suit everyone (see `artifact-with-default-id` below)
 what we eventually realised is that there is no one-size-fits-all here. So, instead we have provided 
 individual rules for each element type so that you can apply them in the way(s) that work for you.
 
