@@ -72,7 +72,7 @@ XML:
 
 -----------
 ## participant-with-default-id
-This rule ensures that the `bpmn:Process` element is assigned a meaningful technical ID instead of using the auto-generated hash provided by the modeler (e.g. `Process_1s1qrpb`).
+This rule ensures that the `bpmn:Participant` element is assigned a meaningful technical ID instead of using the auto-generated hash provided by the modeler (e.g. `Participant_0gkguwx`).
 
 ### Code example that will trigger the rule
 XML:
