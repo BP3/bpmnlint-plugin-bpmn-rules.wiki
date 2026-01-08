@@ -27,7 +27,7 @@ individual rules for each element type so that you can apply them in the way(s) 
 - `gateway-with-default-id`
 - `lane-with-default-id`
 - `participant-with-default-id`
-- `process-with-default-id`
+- [`process-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/process%E2%80%90with%E2%80%90default%E2%80%90id)
 - `sequence-flow-with-default-id`
 - `subprocess-with-default-id`
 
