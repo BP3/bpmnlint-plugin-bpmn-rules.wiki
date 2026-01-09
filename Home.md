@@ -43,7 +43,7 @@ Although we tried to have a rule that 'might' suit everyone (see `artifact-with-
 what we eventually realised is that there is no one-size-fits-all here. So, instead we have provided 
 individual rules for each element type so that you can apply them in the way(s) that work for you.
 
-- [`event-with-default-id`](event-with-default-id)
+- `event-with-default-id`
 - `gateway-with-default-id`
 - [`lane-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/lane%E2%80%90with%E2%80%90default%E2%80%90id)
 - [`participant-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/participant%E2%80%90with%E2%80%90default%E2%80%90id)
