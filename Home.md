@@ -19,6 +19,20 @@ May want to sub-divide these rules into groups!
 - `variable-name-with-invalid-character`
 
 ## Validating IDs
+Having unique IDs for individual BPMN elements is a necessary aspect of the underlying BPMN implementation. 
+To support this the Camunda Modeler(s) helps out by providing a randomized unique ID, e.g. `Process_1cv8yt3` for each BPMN element. 
+(Expressed as a regular expression that would be something like `[A-Z][A-Za-z]+_\d[a-z0-9]{6}`.)
+If these IDs were only ever used "internally" then it probably wouldn't matter but - unfortunately for us - `Operate` tends to use
+these IDs in the UI rather than corresponding names (where those are available) making it rather difficult in many cases to relate
+what you are looking at in `Operate` to what it comes from in `Modeler`. This situation is improved dramatically by giving "meaningful"
+names to process elements, e.g. instead of relying on the default ID `Process_1cv8yt3`, change the ID to `Process_ProcessWithMeaningfulName`.
+
+Many organisations will develop their own naming conventions as part of their coding standards and where they do then they will need to 
+write their own rules to enforce them.
+In the absence of specific naming conventions the rules provided here will at least identity element IDs that still have Camunda default 
+names and thus offer the user the opportunity to provide a more meaningful name (hopefully that adheres to local naming conventions) in its 
+place.
+
 Although we tried to have a rule that 'might' suit everyone (see `artifact-with-default-id` below)
 what we eventually realised is that there is no one-size-fits-all here. So, instead we have provided 
 individual rules for each element type so that you can apply them in the way(s) that work for you.
