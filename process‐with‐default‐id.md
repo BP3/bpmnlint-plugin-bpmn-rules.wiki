@@ -1,4 +1,4 @@
-This rule ensures that the `bpmn:Process` element is assigned a meaningful technical ID instead of using the auto-generated hash provided by the modeler (e.g. `Process_1s1qrpb`).
+This rule ensures that the `bpmn:Process` element is assigned a meaningful technical ID (e.g. `ReviewRequest_Process` or `Process_RequestReview`) instead of using the auto-generated hash provided by the modeler (e.g. `Process_1s1qrpb`).
 
 ## Ruleset(s)
 
