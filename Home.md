@@ -22,6 +22,7 @@ We have sub-divided the rules into the following categories
 
 ## Validating names
 
+- `message-with-default-name` - Unapproved
 - `variable-name-with-invalid-character` - Unapproved
 
 ## Validating IDs
