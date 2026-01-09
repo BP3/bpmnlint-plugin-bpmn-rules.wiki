@@ -29,7 +29,7 @@ We have sub-divided the rules into the following categories
 Having unique IDs for individual BPMN elements is a necessary aspect of the underlying BPMN implementation. 
 To support this the Camunda Modeler(s) helps out by providing a randomized unique ID, e.g. `Process_1cv8yt3` for each BPMN element. 
 (Expressed as a regular expression that would be something like `[A-Z][A-Za-z]+_\d[a-z0-9]{6}`.)
-If these IDs were only ever used "internally" then it probably wouldn't matter but - unfortunately for us - `Operate` tends to use
+If these IDs were only ever used "internally" then it probably wouldn't matter but, unfortunately for us, `Operate` tends to use
 these IDs in the UI rather than corresponding names (where those are available) making it rather difficult in many cases to relate
 what you are looking at in `Operate` to what it comes from in `Modeler`. This situation is improved dramatically by giving "meaningful"
 names to process elements, e.g. instead of relying on the default ID `Process_1cv8yt3`, change the ID to `Process_ProcessWithMeaningfulName`.
