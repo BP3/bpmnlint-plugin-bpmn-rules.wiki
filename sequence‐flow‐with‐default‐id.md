@@ -17,6 +17,6 @@ This rule ensures that the `bpmn:SequenceFlow` element is assigned a meaningful 
 ### Fixed version of the code that triggers the rule
 ```XML
 <bpmn:process id="Process_1c5cw9j" isExecutable="true">
-  <bpmn:sequenceFlow id="Flow" sourceRef="StartEvent_1" targetRef="StartProcessActivity" />
+  <bpmn:sequenceFlow id="Flow_StartToActivity" sourceRef="StartEvent_1" targetRef="StartProcessActivity" />
 </bpmn:process>
 ```
