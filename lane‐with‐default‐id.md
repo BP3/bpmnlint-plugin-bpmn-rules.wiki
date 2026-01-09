@@ -13,7 +13,6 @@ This rule ensures that the `bpmn:Lane` element is assigned a meaningful technica
   <bpmn:lane id="Lane_09cnnha">
     <bpmn:flowNodeRef>StartProcessActivity</bpmn:flowNodeRef>
   </bpmn:lane>
-  <bpmn:lane id="SwimLane" />
 </bpmn:laneSet>
 ```
 
@@ -23,6 +22,5 @@ This rule ensures that the `bpmn:Lane` element is assigned a meaningful technica
   <bpmn:lane id="Lane1">
     <bpmn:flowNodeRef>StartProcessActivity</bpmn:flowNodeRef>
   </bpmn:lane>
-  <bpmn:lane id="Lane2" />
 </bpmn:laneSet>
 ```
