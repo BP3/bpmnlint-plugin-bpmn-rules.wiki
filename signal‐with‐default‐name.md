@@ -1,0 +1,18 @@
+This rule ensures that the `bpmn:Signal` element has a manually defined, significant Name instead of using auto-generated hash provided by the modeler (e.g. `Signal_23t8lvt`).
+
+## Ruleset(s)
+
+| Ruleset     | Level   |
+|-------------|---------|
+| All         | `info`  |
+| Recommended | `info`  |
+
+### Code example that will trigger the rule
+```XML
+<bpmn:signal id="Signal_23t8lvt" name="Signal_23t8lvt" />
+```
+
+### Fixed version of the code that triggers the rule
+```XML
+<bpmn:signal id="Signal_23t8lvt" name="Signal" />
+```
