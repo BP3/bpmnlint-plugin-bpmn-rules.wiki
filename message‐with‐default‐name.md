@@ -14,5 +14,5 @@ This rule ensures that the `bpmn:Message` element has a manually defined, signif
 
 ### Fixed version of the code that triggers the rule
 ```XML
-<bpmn:message id="Message_2ajovd3" name="OrderCancelled_Message" />
+<bpmn:message id="Message_316gp6b" name="OrderCancelled_Message" />
 ```
