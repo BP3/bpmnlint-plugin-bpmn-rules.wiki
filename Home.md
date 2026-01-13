@@ -72,4 +72,4 @@ individual rules for each element type so that you can apply them in the way(s) 
 
 ## Miscellaneous
 
-- `variable-name-with-invalid-character` - Unapproved
+- [`variable-name-with-invalid-character`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/variable%E2%80%90name%E2%80%90with%E2%80%90invalid%E2%80%90character) - Unapproved
