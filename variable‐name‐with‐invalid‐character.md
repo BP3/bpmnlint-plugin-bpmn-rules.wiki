@@ -1,0 +1,33 @@
+This rule checks all Zeebe Input/Output Mappings and Script Result Variables for naming violations. It prevents the use of whitespace, operators, and leading numbers.
+
+## Ruleset(s)
+
+| Ruleset     | Level   |
+|-------------|---------|
+| All         | `info`  |
+| Recommended | `info`  |
+
+
+### Code example that will trigger the rule
+```XML
+<bpmn:serviceTask id="ServiceTask_InvalidIO" name="Process Data">
+  <bpmn:extensionElements>
+    <zeebe:ioMapping>
+      <zeebe:input target="Input Variable" source="=source" />
+      <zeebe:output target="total-cost+" source="=result" />
+    </zeebe:ioMapping>
+  </bpmn:extensionElements>
+</bpmn:serviceTask>
+```
+
+### Fixed version of the code that triggers the rule
+```XML
+<bpmn:serviceTask id="ServiceTask_Valid" name="Process Data">
+  <bpmn:extensionElements>
+    <zeebe:ioMapping>
+      <zeebe:input target="inputVariable" source="=source" />
+      <zeebe:output target="total_cost" source="=result" />
+    </zeebe:ioMapping>
+  </bpmn:extensionElements>
+</bpmn:serviceTask>
+```
