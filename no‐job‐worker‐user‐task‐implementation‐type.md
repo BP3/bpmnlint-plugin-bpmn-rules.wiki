@@ -1,6 +1,6 @@
-This rule ensures that all User Tasks use the native Zeebe User Task implementation rather than the Job Worker implementation.
+This rule ensures that all User Tasks use the native Zeebe User Task implementation rather than the Job Worker implementation. In versions up to and including 8.7 the Job Worker implementation was the default. From 8.8 onwards the Job Worker option is no longer supported and will result in an error. If you have only started developing processes with versions of Camunda from 8.8 onwards then you can turn this rule `off`.
 
-By enforcing "Zeebe User Task" implementation, we ensure consistent behavior across the platform and full compatibility with Camunda’s native User Task features (like the `zeebe:assignmentDefinition`).
+By enforcing "Zeebe User Task" implementation, we ensure consistent behaviour across the platform and full compatibility with Camunda’s native User Task features (like the `zeebe:assignmentDefinition`).
 
 ## Ruleset(s)
 
