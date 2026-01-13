@@ -22,7 +22,8 @@ By enforcing "Zeebe User Task" implementation, we ensure consistent behavior acr
 ```XML
 <bpmn:userTask id="Activity_1mkqbux" name="external form">
   <bpmn:extensionElements>
-    <zeebe:userTask /> <zeebe:formDefinition externalReference="" />
+    <zeebe:userTask /> 
+    <zeebe:formDefinition externalReference="" />
   </bpmn:extensionElements>
 </bpmn:userTask>
 ```
