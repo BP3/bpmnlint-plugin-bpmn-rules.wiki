@@ -4,7 +4,7 @@
 
 - [Getting Started](Recommended-.bpmnlintrc-settings-for-getting-started)
   - Predefined rulesets
-- [Advanced rule selection](Advanced-settings-for-.bpmnlintrc-file)
+  - [Advanced rule selection](Advanced-settings-for-.bpmnlintrc-file)
 
 ## For Rule Developers
 
