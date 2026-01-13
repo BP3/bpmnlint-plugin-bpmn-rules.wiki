@@ -68,7 +68,7 @@ individual rules for each element type so that you can apply them in the way(s) 
 ## Validating worker tasks
 
 - [`no-job-worker-user-task-implementation-type`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/no%E2%80%90job%E2%80%90worker%E2%80%90user%E2%80%90task%E2%80%90implementation%E2%80%90type) - Unapproved
-- `user-task-without-assignment-details` - Unapproved
+- [`user-task-without-assignment-details`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/user%E2%80%90task%E2%80%90without%E2%80%90assignment%E2%80%90details) - Unapproved
 
 ## Miscellaneous
 
