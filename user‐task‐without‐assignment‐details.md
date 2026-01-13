@@ -1,0 +1,27 @@
+This rule ensures that every User Task has at least one form of assignment defined: an Assignee, Candidate Groups, or Candidate Users.
+
+## Ruleset(s)
+
+| Ruleset     | Level   |
+|-------------|---------|
+| All         | `info`  |
+| Recommended | `info`  |
+
+### Code example that will trigger the rule
+```XML
+<bpmn:userTask id="UserTask_1" name="Review Invoice">
+  <bpmn:extensionElements>
+    <zeebe:formDefinition formId="invoice-form" />
+    </bpmn:extensionElements>
+</bpmn:userTask>
+```
+
+### Fixed version of the code that triggers the rule
+```XML
+<bpmn:userTask id="UserTask_1" name="Review Invoice">
+  <bpmn:extensionElements>
+    <zeebe:userTask />
+    <zeebe:assignmentDefinition assignee="demo" candidateGroups="accounting" />
+  </bpmn:extensionElements>
+</bpmn:userTask>
+```
