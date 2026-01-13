@@ -51,10 +51,10 @@ individual rules for each element type so that you can apply them in the way(s) 
 - [`gateway-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/gateway%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`activity-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/activity%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`lane-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/lane%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
+- [`message-flow-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/message%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`participant-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/participant%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`process-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/process%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`sequence-flow-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/sequence%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
-- [`message-flow-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/message%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`subprocess-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/subprocess%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 
 ### Deprecated
