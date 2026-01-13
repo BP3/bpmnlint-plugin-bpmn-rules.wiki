@@ -22,10 +22,10 @@ We have sub-divided the rules into the following categories
 
 ## Validating names
 
-- [`message-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/message%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
-- [`signal-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/signal%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
 - [`error-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/error%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
 - [`escalation-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/escalation%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
+- [`message-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/message%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
+- [`signal-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/signal%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
 - [`variable-name-with-invalid-character`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/variable%E2%80%90name%E2%80%90with%E2%80%90invalid%E2%80%90character) - Unapproved
 
 ## Validating IDs
@@ -47,9 +47,9 @@ Although we tried to have a rule that 'might' suit everyone (see `artifact-with-
 what we eventually realised is that there is no one-size-fits-all here. So, instead we have provided 
 individual rules for each element type so that you can apply them in the way(s) that work for you.
 
+- [`activity-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/activity%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`event-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/event%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`gateway-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/gateway%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
-- [`activity-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/activity%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`lane-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/lane%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`message-flow-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/message%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`participant-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/participant%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
