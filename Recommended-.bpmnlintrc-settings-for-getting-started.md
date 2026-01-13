@@ -1,3 +1,5 @@
+Using BPMN Lint requires a `.bpmnlintrc` file as described here <ref to Camunda docs>.
+
 Initial `.bpmnlintrc` file
 
 ```json
