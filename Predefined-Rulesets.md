@@ -11,7 +11,7 @@ Each ruleset lists both the recommended rules and the level at which they should
 |---------------------------------------------|-------|-------------------|------------|
 | activity-with-default-id                    | warn  | warn              | error      |
 | activity-without-type                       | info  | info              | info       |
-| artifact-with-default-id                    | off   | off               | off        |
+| artifact-with-default-id                    | info  | off               | off        |
 | event-with-default-id                       | info  | info              | warn       |
 | error-with-default-name                     | warn  | warn              | error      |
 | escalation-with-default-name                | info  | info              | warn       |
