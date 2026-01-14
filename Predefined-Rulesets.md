@@ -3,9 +3,9 @@ So, to facilitate new users when getting started a number of predefined rulesets
 
 Each ruleset lists both the recommended rules and the level at which they should report, e.g. `error`, `warn`, `info` or `off` to disable the rule altogether.
 
-1. `all`
-1. `getting-started`
-1. `advanced`
+1. `all` - all rules included 
+1. `getting-started` - not too strict and therefore not too noisy - to get you started
+1. `advanced` - more strict, more like what regular users should feel comfortable with
 
 | Rule                                        | `all` | `getting-started` | `advanced` |
 |---------------------------------------------|-------|-------------------|------------|
