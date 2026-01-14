@@ -3,11 +3,13 @@ This rule ensures that all User Tasks use the native Zeebe User Task implementat
 By enforcing "Zeebe User Task" implementation, we ensure consistent behaviour across the platform and full compatibility with Camunda’s native User Task features (like the `zeebe:assignmentDefinition`).
 
 ## Ruleset(s)
+For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `info`  |
+| Ruleset           | Level   |
+|-------------------|---------|
+| `all`             | `error` |
+| `getting-started` | `error` |
+| `advanced`        | `error` |
 
 ### Code example that will trigger the rule
 ```XML
