@@ -18,7 +18,7 @@ By enforcing "Zeebe User Task" implementation, we ensure consistent behaviour ac
 </bpmn:userTask>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:userTask id="Activity_1mkqbux" name="external form">
   <bpmn:extensionElements>
