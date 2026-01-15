@@ -5,6 +5,7 @@ Every rule is a JavaScript module located in `/rules/`. A rule consists of a `ch
 
 
 ```JavaScript
+// bpmnlint-utils exports both 'is' and 'isAny'
 const { is } = require('bpmnlint-utils');
 
 /**
