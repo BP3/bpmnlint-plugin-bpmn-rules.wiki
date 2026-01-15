@@ -17,17 +17,78 @@ Assuming the rule has the name `<rulename>` in the `rules` directory, create the
 bpmnlint-plugin-bpmn-rules
 |
 |-- rules
-|   |-- ruleName.js
+|   |-- <rulename>.js
 |   |-- ...
 |-- test
-|   |-- ruleName.spec.js
+|   |-- <rulename>.spec.js
 |   |-- ...
 |-- ...
 ```
 
-The content of a spec file should also follow a template:
+<br/>
+
+## 2. Write the test code using the template for it
+
+A spec file must always include:
+- Imports for the helper functions
+- The `verifyRule` statement with both the current filename and test specification lists:
+  * Valid test specifications
+  * Invalid test specifications
+
+<br/>
+
+A **valid test specification** must only have a **name** and the **xml fragment** to be tested as follows:
+
 ```javascript
-//ruleName.spec.js
+{
+  name: '<name the valid test>',
+  moddleElement: createModdle(
+    generateFragment(
+      `<bpmn:elementToBeTested>
+        ...
+      </bpmn:elementToBeTested>`
+    )
+  )
+}
+```
+
+<br/>
+
+The XML uses template strings to allow for multiple lines and its content is meant to be a copy of the XML element from an actual bpmn model.
+The Wiki docs for the existing rules show examples of it, however here's an example:
+```xml
+<bpmn:businessRuleTask id="Activity_ValidateRequest" name="Validate Request">
+  <bpmn:incoming>Flow_0cr44ol</bpmn:incoming>
+  <bpmn:outgoing>Flow_193ovze</bpmn:outgoing>
+</bpmn:businessRuleTask>
+```
+
+<br/>
+
+An **invalid test specification** must have both **name** and the **xml fragment** and the **rule report** with an **element id** and the exact **message** that the rule should output:
+
+```javascript
+{
+  name: '<name the invalid test>',
+  moddleElement: createModdle(
+    generateFragment(
+      `<bpmn:elementToBeTested>
+        ...
+      </bpmn:elementToBeTested>`
+    )
+  ),
+  report: {
+    id: '<element id>',
+    message: '<exact message that the rule should output>',
+  },
+}
+```
+
+<br/>
+
+The full specification file code must look like the example below:
+```javascript
+//<rulename>.spec.js
 
 /*================================================================================
  =
@@ -35,7 +96,7 @@ The content of a spec file should also follow a template:
  =
  =  bpmn-rules
  =
- = Copyright © BP3 Global. 2025. All Rights Reserved.
+ = Copyright © BP3 Global. 2026. All Rights Reserved.
  = This software is subject to copyright protection under
  = the laws of the United States, United Kingdom and other countries.
  =
@@ -43,15 +104,10 @@ The content of a spec file should also follow a template:
 
 //this is the helper that will allow to create xml fragments to use in the tests
 const { createModdle } = require('bpmnlint/lib/testers/helper');
-
 //this is a helper function, all tests should use xml fragments instead of full bpmn diagrams
-const { verifyRule, generateFragment } = require('helper');
+const { verifyRule, generateFragment } = require('./helper');
 
-//this is the rule instance
-const ruleInstance = require('/rules/ruleName');
-
-
-verifyRule({
+verifyRule(__filename, {
   valid: [
     {
       name: '<name the valid test>',
@@ -81,5 +137,4 @@ verifyRule({
     // add more invalid tests here
   ],
 });
-
 ```
