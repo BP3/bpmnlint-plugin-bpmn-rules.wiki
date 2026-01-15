@@ -43,7 +43,7 @@ See [How to write tests for rules](https://github.com/BP3/bpmnlint-plugin-bpmn-r
 1. Export: Add your rule to `/index.js`.
 2. Config: Add the rule to each ruleset configuration that can be used in `.bpmnlintrc` - set the severity to either one of `off`, `info`, `warn`, or `error`.
 
-<br/>
+<br/><br/>
 
 [Filipe] The readme is to be deprecated and replaced by the Wiki.
 ## 5. Update the README
