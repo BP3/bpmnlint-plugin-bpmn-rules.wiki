@@ -14,7 +14,8 @@ The steps are as follows:
 Assuming the rule has the name `<rulename>` in the `rules` directory, create the corresponding test specification by adding a file  named `<rulename>.spec.js` in the `test` directory:
 
 ```
-.
+bpmnlint-plugin-bpmn-rules
+|
 |-- rules
 |   |-- ruleName.js
 |   |-- ...
