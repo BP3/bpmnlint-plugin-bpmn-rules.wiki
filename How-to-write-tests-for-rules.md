@@ -1,21 +1,27 @@
-This page has details of how to write tests for rules.
+Writing tests is a critical step to ensure the linter works as intended.
 
-As is, the current test implementations leverage the setup that bpmnlint uses itself.
+As is, the tests currently leverage the test setup that bpmnlint uses itself.
 
-As such the chosen approach is meant to work using the following combination:
-1. Create a rule with <rulename> in the `rules` directory
-2. Create the corresponding test by adding a spec file in the `test` directory
+Once you have a rule you can write the test for it.
+The steps are as follows:
+1. Create the test specification file
+2. Write the test code using the template for it
 
-It should look like this
+<br/>
+
+## 1. Create the test specification file
+
+Assuming the rule has the name `<rulename>` in the `rules` directory, create the corresponding test specification by adding a file  named `<rulename>.spec.js` in the `test` directory:
+
 ```
-- bpmnlint-plugin-bpmn-rules
- + rules
-   - ruleName.js
-   - ...
- + test
-   - ruleName.spec.js
-   - ...
- ...
+.
+|   +-- rules
+|       +-- ruleName.js
+|       +-- ...
+|   +-- test
+|       +-- ruleName.spec.js
+|       +-- ...
++-- ...
 ```
 
 The content of a spec file should also follow a template:
