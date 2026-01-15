@@ -30,3 +30,4 @@ For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 </bpmn:userTask>
 ```
 ## See also/Related
+None.
