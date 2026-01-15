@@ -36,6 +36,7 @@ A spec file must always include:
   * Invalid test specifications
 
 <br/>
+<br/>
 
 A **valid test specification** must only have a **name** and the **xml fragment** to be tested as follows:
 
@@ -53,6 +54,7 @@ A **valid test specification** must only have a **name** and the **xml fragment*
 ```
 
 <br/>
+<br/>
 
 The XML uses template strings to allow for multiple lines and its content is meant to be a copy of the XML element from an actual bpmn model.
 The Wiki docs for the existing rules show examples of it, however here's an example:
@@ -63,6 +65,7 @@ The Wiki docs for the existing rules show examples of it, however here's an exam
 </bpmn:businessRuleTask>
 ```
 
+<br/>
 <br/>
 
 An **invalid test specification** must have both **name** and the **xml fragment** and the **rule report** with an **element id** and the exact **message** that the rule should output:
