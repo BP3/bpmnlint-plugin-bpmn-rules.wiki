@@ -68,18 +68,19 @@ RuleTester.verify('my-new-rule', rule, {
 1. Export: Add your rule to `lib/index.js`.
 2. Config: Add the rule to the default configuration in `config/bpmnlintrc` (set to `info`, `warn`, or `error`).
 
+[Filipe] The readme is going to be replaced by the wiki
 ## 5. Update the README
 To ensure users can see the current capabilities of the package, you must add the rule to the table in the main `README.md`.
--  Location: The "The rules included in this package" table.
+- Location: The "The rules included in this package" table.
 - Format: Use backticks for the rule name and provide a concise one-sentence description.
 
 ## 6. Create Individual Documentation
-Create a dedicated Markdown page (or Wiki entry) following the BP3 standard:
+Create a dedicated Wiki page - also using Markdown - following the BP3 standard:
 
-Rationale: Explain the business/technical "Why" for the rule.
+Rationale: Explain the business & technical "Why" for the rule.
 
 ❌ Code Example: XML snippet of the violation.
 
 ✅ Fixed Version: XML snippet of the correction.
 
-Ruleset Table: Specify the level (`info`/`warn`/`error`).
+Ruleset Table: Specify the default severity level per ruleset (`off` | `info` | `warn` | `error`).
