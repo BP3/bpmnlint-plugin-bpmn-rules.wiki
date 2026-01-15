@@ -1,7 +1,7 @@
 Writing tests is a critical step to ensure the linter works as intended.
-
 As is, the tests currently leverage the test setup that bpmnlint uses itself.
 
+# Steps required
 Once you have a rule you can write the test for it.
 The steps are as follows:
 1. Create the test specification file
@@ -15,13 +15,13 @@ Assuming the rule has the name `<rulename>` in the `rules` directory, create the
 
 ```
 .
-|   +-- rules
-|       +-- ruleName.js
-|       +-- ...
-|   +-- test
-|       +-- ruleName.spec.js
-|       +-- ...
-+-- ...
+|-- rules
+|   |-- ruleName.js
+|   |-- ...
+|-- test
+|   |-- ruleName.spec.js
+|   |-- ...
+|-- ...
 ```
 
 The content of a spec file should also follow a template:
