@@ -4,7 +4,7 @@ By enforcing "Zeebe User Task" implementation, we ensure consistent behaviour ac
 
 <img width="813" height="431" alt="Image" src="https://github.com/user-attachments/assets/0b7ff749-33ea-4cad-a4ad-5dfefa18ad73" />
 
-<img width="1727" height="400" alt="Image" src="https://github.com/user-attachments/assets/6504b8d0-8e16-4b15-a222-562bc374b2a4" />
+<img width="1727" height="300" alt="Image" src="https://github.com/user-attachments/assets/6504b8d0-8e16-4b15-a222-562bc374b2a4" />
 
 ## Ruleset(s)
 For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
