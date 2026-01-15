@@ -1,4 +1,13 @@
-This page has details for developing new rules.
+Writing new rules requires taking a few elements into account:
+1. Rule Structure
+2. Developing the logic
+3. Testing Rules
+4. Register the Rule
+5. Update the README
+6. Create Individual Documentation
+
+<br/>
+<br/>
 
 ## 1. Rule Structure
 Every rule is a JavaScript module located in `/rules/`. A rule consists of a `check` function that the linter calls as it "walks" the BPMN tree.
