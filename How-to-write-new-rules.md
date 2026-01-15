@@ -20,7 +20,7 @@ module.exports = function() {
 };
 ```
 
-\
+/
 
 ## 2. Developing the Logic
 When writing your logic, keep these principles in mind:
