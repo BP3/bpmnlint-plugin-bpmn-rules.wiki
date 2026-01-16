@@ -12,7 +12,9 @@ This rule ensures that the `bpmn:Signal` element has a manually defined, signifi
 <bpmn:signal id="Signal_23t8lvt" name="Signal_23t8lvt" />
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:signal id="Signal_23t8lvt" name="Signal" />
 ```
+
+## See also/Related
