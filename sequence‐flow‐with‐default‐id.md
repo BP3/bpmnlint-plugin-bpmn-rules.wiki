@@ -14,9 +14,11 @@ This rule ensures that the `bpmn:SequenceFlow` element is assigned a meaningful 
 </bpmn:process>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:process id="Process_1c5cw9j" isExecutable="true">
   <bpmn:sequenceFlow id="Flow_StartToActivity" sourceRef="StartEvent_1" targetRef="StartProcessActivity" />
 </bpmn:process>
 ```
+
+## See also/Related
