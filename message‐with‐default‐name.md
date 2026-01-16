@@ -19,4 +19,4 @@ This rule ensures that the `bpmn:Message` element has a manually defined, signif
 ```
 
 ## See also/Related
-- `event-default-id`
+- [`event-default-id`](event-with-default-id)
