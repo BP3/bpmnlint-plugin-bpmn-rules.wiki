@@ -12,7 +12,9 @@ This rule ensures that the `bpmn:Error` element has a manually defined, signific
 <bpmn:error id="Error_0fv8vco" name="Error_16pj7t5" />
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:error id="Error_0fv8vco" name="ErrorFailTask" />
 ```
+
+## See also/Related
