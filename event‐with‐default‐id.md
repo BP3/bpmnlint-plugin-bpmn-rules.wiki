@@ -24,10 +24,12 @@ This error also works for the following event types as well
 </bpmn:process>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:process id="Process_1s1qrpb" isExecutable="true">
   <bpmn:boundaryEvent id="BoundaryEvent" attachedToRef="Activity">
   </bpmn:boundaryEvent>
 </bpmn:process>
 ```
+
+## See also/Related
