@@ -13,8 +13,10 @@ This rule ensures that the `bpmn:Process` element is assigned a meaningful, desc
 </bpmn:process>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:process id="Process_1s1qrpb" name="Review Request Process" isExecutable="true">
 </bpmn:process>
 ```
+
+## See also/Related
