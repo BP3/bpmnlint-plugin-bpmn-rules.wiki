@@ -21,4 +21,4 @@ This rule ensures that the `bpmn:SequenceFlow` element is assigned a meaningful 
 </bpmn:process>
 ```
 
-## See also/Related
+## See also/Related
