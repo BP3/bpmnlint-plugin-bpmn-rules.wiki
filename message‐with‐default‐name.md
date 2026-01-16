@@ -12,7 +12,9 @@ This rule ensures that the `bpmn:Message` element has a manually defined, signif
 <bpmn:message id="Message_316gp6b" name="Message_316gp6b" />
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:message id="Message_316gp6b" name="OrderCancelled_Message" />
 ```
+
+## See also/Related
