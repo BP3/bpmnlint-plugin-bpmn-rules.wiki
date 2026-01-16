@@ -1,4 +1,4 @@
-This rule ensures that the `bpmn:Message` element has a manually defined, significant Name instead of using auto-generated hash provided by the modeler (e.g. `Message_316gp6b`).
+This rule ensures that the `bpmn:Message` element has a manually defined, significant Name instead of using auto-generated name (matching the message Id) provided by the modeler (e.g. `Message_316gp6b`).
 
 ## Ruleset(s)
 
@@ -19,3 +19,4 @@ This rule ensures that the `bpmn:Message` element has a manually defined, signif
 ```
 
 ## See also/Related
+- `event-default-id`
