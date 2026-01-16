@@ -9,7 +9,9 @@ Writing new rules requires taking a few elements into account:
 ## 1. Rule Structure
 Every rule is a JavaScript module located in `/rules/`. A rule consists of a `check` function that the linter calls as it "walks" the BPMN tree.
 
-[Joe] Do we want to say something about what the `check` function should return - maybe `true` or `false`?
+[Joe]
+- Do we want to say something about the variables that are passed into the `check` function? 
+- Do we want to say something about what the `check` function should return - maybe `true` or `false`?
 
 ```JavaScript
 // bpmnlint-utils exports both 'is' and 'isAny'
