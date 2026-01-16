@@ -14,9 +14,11 @@ This rule ensures that the `bpmn:Participant` element is assigned a meaningful t
 </bpmn:collaboration>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:collaboration id="Collaboration_1u0tsgp">
   <bpmn:participant id="Participant1" name="Participant 1" processRef="Process_1c5cw9j" />
 </bpmn:collaboration>
 ```
+
+## See also/Related
