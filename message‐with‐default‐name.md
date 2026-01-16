@@ -2,10 +2,11 @@ This rule ensures that the `bpmn:Message` element has a manually defined, signif
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `info`  |
+| Ruleset           | Level   |
+|-------------------|---------|
+| `all`             | `warn`  |
+| `getting-started` | `warn`  |
+| `advanced`        | `error` |
 
 ### Code example that will trigger the rule
 ```XML
