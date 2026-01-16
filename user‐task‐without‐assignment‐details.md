@@ -16,7 +16,7 @@ This rule ensures that every User Task has at least one form of assignment defin
 </bpmn:userTask>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:userTask id="UserTask_1" name="Review Invoice">
   <bpmn:extensionElements>
