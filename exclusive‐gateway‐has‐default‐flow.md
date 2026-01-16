@@ -23,4 +23,4 @@ This rule ensures that every Exclusive Gateway (XOR) that branches into multiple
 </bpmn:exclusiveGateway>
 ```
 
-## See also/Related
+## See also/Related
