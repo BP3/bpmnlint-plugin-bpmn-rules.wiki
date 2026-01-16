@@ -14,9 +14,11 @@ This rule ensures that the `bpmn:MessageFlow` element is assigned a meaningful t
 </bpmn:process>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:process id="Process_1c5cw9j" isExecutable="true">
     <bpmn:messageFlow id="MessageFlow_Task1_To_Task2" sourceRef="StartProcessActivity" targetRef="Activity_150fsc7" />
 </bpmn:process>
 ```
+
+## See also/Related
