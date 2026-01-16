@@ -15,10 +15,12 @@ This rule ensures that the `bpmn:Activity` element is assigned a meaningful tech
 </bpmn:process>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:process id="Process_1s1qrpb" isExecutable="true">
   <bpmn:task id="Activity" name="Review Request">
   </bpmn:task>
 </bpmn:process>
 ```
+
+## See also/Related
