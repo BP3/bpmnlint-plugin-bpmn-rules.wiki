@@ -1,6 +1,6 @@
-This rule ensures that the `bpmn:Event` element is assigned a meaningful technical ID instead of using the auto-generated hash provided by the modeler (e.g. `Event_1490aig`).
+This rule ensures that the `bpmn:Event` element is assigned a meaningful Id instead of using the default provided by the modeler (e.g. `Event_1490aig`).
 
-This error also works for the following event types as well
+This rule also works for the following event types as well
 
 * Compensation
 * Error
