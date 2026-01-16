@@ -33,3 +33,5 @@ This rule also works for the following event types as well
 ```
 
 ## See also/Related
+
+- [`message-with-default-name`]()
