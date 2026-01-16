@@ -17,4 +17,4 @@ This rule ensures that the `bpmn:Escalation` element has a manually defined, sig
 <bpmn:escalation id="Escalation_0eb1rq6" name="EscalationToManager" />
 ```
 
-## See also/Related
+## See also/Related
