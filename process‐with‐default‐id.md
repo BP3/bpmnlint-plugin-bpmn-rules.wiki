@@ -14,8 +14,10 @@ This rule ensures that the `bpmn:Process` element is assigned a meaningful techn
 </bpmn:process>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:process id="ReviewRequest_Process" isExecutable="true">
 </bpmn:process>
 ```
+
+## See also/Related
