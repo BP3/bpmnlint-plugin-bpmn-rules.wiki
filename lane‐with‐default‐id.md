@@ -16,7 +16,7 @@ This rule ensures that the `bpmn:Lane` element is assigned a meaningful technica
 </bpmn:laneSet>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:laneSet id="LaneSet_1vj1ghx">
   <bpmn:lane id="Lane1">
@@ -24,3 +24,5 @@ This rule ensures that the `bpmn:Lane` element is assigned a meaningful technica
   </bpmn:lane>
 </bpmn:laneSet>
 ```
+
+## See also/Related
