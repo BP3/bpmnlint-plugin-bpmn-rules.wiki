@@ -15,10 +15,12 @@ This rule ensures that the `bpmn:SubProcess` element is assigned a meaningful te
 </bpmn:process>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:process id="Process_1ptltre" isExecutable="true">
   <bpmn:subProcess id="EmbeddedSubprocess">
   </bpmn:subProcess>
 </bpmn:process>
 ```
+
+## See also/Related
