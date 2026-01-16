@@ -15,10 +15,12 @@ This rule ensures that every Exclusive Gateway (XOR) that branches into multiple
 </bpmn:exclusiveGateway>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:exclusiveGateway id="Gateway_1u56rij" name="Is Approved?" default="Flow_No">
   <bpmn:outgoing>Flow_Yes</bpmn:outgoing>
   <bpmn:outgoing>Flow_No</bpmn:outgoing>
 </bpmn:exclusiveGateway>
 ```
+
+## See also/Related
