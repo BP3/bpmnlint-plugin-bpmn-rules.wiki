@@ -20,7 +20,7 @@ This rule checks all Zeebe Input/Output Mappings and Script Result Variables for
 </bpmn:serviceTask>
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:serviceTask id="ServiceTask_Valid" name="Process Data">
   <bpmn:extensionElements>
