@@ -12,7 +12,9 @@ This rule ensures that the `bpmn:Escalation` element has a manually defined, sig
 <bpmn:escalation id="Escalation_0eb1rq6" name="Escalation_0eb1rq6" />
 ```
 
-### Fixed version of the code that triggers the rule
+### Fixed version of the code
 ```XML
 <bpmn:escalation id="Escalation_0eb1rq6" name="EscalationToManager" />
 ```
+
+## See also/Related
