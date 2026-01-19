@@ -9,9 +9,9 @@ This rule ensures that the `bpmn:MessageFlow` element is assigned a meaningful t
 
 ### Code example that will trigger the rule
 ```XML
-<bpmn:process id="Process_1c5cw9j" name="New BPMN diagram" isExecutable="true">
+<bpmn:collaboration id="Collaboration_1u0tsgp">
   <bpmn:messageFlow id="Flow_0qwei4j" sourceRef="Task_1" targetRef="Task_2" />
-</bpmn:process>
+</bpmn:collaboration>
 ```
 
 ### Fixed version of the code
