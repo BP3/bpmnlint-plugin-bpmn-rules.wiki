@@ -6,6 +6,7 @@ This rule ensures that the `bpmn:Escalation` element has a manually defined, sig
 |-------------|---------|
 | All         | `info`  |
 | Recommended | `info`  |
+| Strict      | `warn`  |
 
 ### Code example that will trigger the rule
 ```XML
