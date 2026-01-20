@@ -1,13 +1,12 @@
-This rule ensures that every Exclusive Gateway (XOR) that branches into multiple paths has a Default Sequence Flow defined.
+This rule ensures that every Exclusive Gateway (XOR) that branches into multiple paths (i.e. more than one) has a default sequence flow defined.
 
 ## Ruleset(s)
 For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 
 | Ruleset           | Level   |
 |-------------------|---------|
-| `all`             | `info` |
-| `getting-started` | `info` |
-| `advanced`        | `warn` |
+| `recommended`     | `info` |
+| `strict`          | `warn` |
 
 ### Code example that will trigger the rule
 ```XML
