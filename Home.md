@@ -22,12 +22,12 @@ We have sub-divided the rules into the following categories
 
 ## Validating names
 
-- [`error-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/error%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
-- [`escalation-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/escalation%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
-- [`message-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/message%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
-- `process-with-default-name` - Unapproved
-- [`signal-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/signal%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
-- [`variable-name-with-invalid-character`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/variable%E2%80%90name%E2%80%90with%E2%80%90invalid%E2%80%90character) - Unapproved
+- [`error-with-default-name`](error-with-default-name) - Unapproved
+- [`escalation-with-default-name`](escalation-with-default-name) - Unapproved
+- [`message-with-default-name`](message-with-default-name) - Unapproved
+- [`process-with-default-name`](process-with-default-name) - Unapproved
+- [`signal-with-default-name`](signal-with-default-name) - Unapproved
+- [`variable-name-with-invalid-character`](variable-name-with-invalid-character) - Unapproved
 
 ## Validating IDs
 Having unique IDs for individual BPMN elements is a necessary aspect of the underlying BPMN implementation. 
