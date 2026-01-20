@@ -4,7 +4,7 @@ This rule ensures that the `bpmn:Message` element has a manually defined and sig
 
 | Ruleset           | Level   |
 |-------------------|---------|
-| `all`             | `warn`  |
+| `all`             | `info`  |
 | `getting-started` | `warn`  |
 | `advanced`        | `error` |
 
