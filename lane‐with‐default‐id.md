@@ -26,7 +26,7 @@ This rule ensures that the `bpmn:Lane` element is assigned a meaningful technica
       <bpmn:flowNodeRef>StartProcessActivity</bpmn:flowNodeRef>
     </bpmn:lane>
   </bpmn:laneSet>
-<bpmn:process id="Process_1c5cw9j">
+</bpmn:process>
 
 ```
 
