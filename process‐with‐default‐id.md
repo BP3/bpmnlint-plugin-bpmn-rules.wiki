@@ -1,8 +1,8 @@
 This rule ensures that the `bpmn:Process` element is assigned a meaningful technical ID (e.g. `ReviewRequest_Process` or `Process_RequestReview`) instead of using the auto-generated hash provided by the modeler (e.g. `Process_1s1qrpb`).
 
-<img width="931" height="263" src="https://github.com/user-attachments/assets/53841b7b-093f-48cc-b184-8da93411b1ae" />
+<img width="945" height="263" src="https://github.com/user-attachments/assets/120bbf41-8ddc-4e0f-b1a4-7a3c657dc2a3" />
 
-<img width="953" height="259" src="https://github.com/user-attachments/assets/c5414f59-5e33-4a50-8b1d-937792df3293" />
+<img width="921" height="254" src="https://github.com/user-attachments/assets/39ce397e-ab67-47c3-b987-c09034a43d67" />
 
 ## Ruleset(s)
 
