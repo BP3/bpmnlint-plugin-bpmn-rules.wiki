@@ -25,7 +25,7 @@ We have sub-divided the rules into the following categories
 - [`error-with-default-name`](error-with-default-name) - Unapproved
 - [`escalation-with-default-name`](escalation-with-default-name) - Unapproved
 - [`message-with-default-name`](message-with-default-name) - Unapproved
-- [`process-with-default-name`](process-with-default-name) - Unapproved
+- [`process-with-default-name`](process%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
 - [`signal-with-default-name`](signal-with-default-name) - Unapproved
 - [`variable-name-with-invalid-character`](variable-name-with-invalid-character) - Unapproved
 
