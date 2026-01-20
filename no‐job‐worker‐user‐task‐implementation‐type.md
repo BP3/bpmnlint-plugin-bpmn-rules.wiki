@@ -14,9 +14,8 @@ For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 
 | Ruleset           | Level   |
 |-------------------|---------|
-| `all`             | `error` |
-| `getting-started` | `error` |
-| `advanced`        | `error` |
+| `recommended`     | `error` |
+| `strict`          | `error` |
 
 ### Code example that will trigger the rule
 ```XML
