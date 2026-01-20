@@ -1,11 +1,13 @@
 This rule ensures that every Exclusive Gateway (XOR) that branches into multiple paths has a Default Sequence Flow defined.
 
 ## Ruleset(s)
+For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `info`  |
+| Ruleset           | Level   |
+|-------------------|---------|
+| `all`             | `info` |
+| `getting-started` | `info` |
+| `advanced`        | `warn` |
 
 ### Code example that will trigger the rule
 ```XML
@@ -24,3 +26,4 @@ This rule ensures that every Exclusive Gateway (XOR) that branches into multiple
 ```
 
 ## See also/Related
+[`inclusive-gateway-has-default-flow`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/exclusive%E2%80%90gateway%E2%80%90has%E2%80%90default%E2%80%90flow)
