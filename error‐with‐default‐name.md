@@ -1,4 +1,4 @@
-This rule ensures that the `bpmn:Error` element has a manually defined and significant Name instead of using auto-generated hash provided by the modeler (e.g. `Error_0h09e3l`).
+This rule ensures that the `bpmn:Error` element has a manually defined and significant name instead of using auto-generated hash provided by the modeler (e.g. `Error_0h09e3l`).
 
 ## Ruleset(s)
 
