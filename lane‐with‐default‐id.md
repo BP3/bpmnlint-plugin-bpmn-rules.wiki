@@ -6,6 +6,7 @@ This rule ensures that the `bpmn:Lane` element is assigned a meaningful technica
 |-------------|---------|
 | All         | `info`  |
 | Recommended | `info`  |
+| Strict      | `info`  |
 
 ### Code example that will trigger the rule
 ```XML
