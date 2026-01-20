@@ -5,7 +5,8 @@ This rule ensures that the `bpmn:Error` element has a manually defined, signific
 | Ruleset     | Level   |
 |-------------|---------|
 | All         | `info`  |
-| Recommended | `info`  |
+| Recommended | `warn`  |
+| Strict      | `error`  |
 
 ### Code example that will trigger the rule
 ```XML
