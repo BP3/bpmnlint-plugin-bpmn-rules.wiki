@@ -2,10 +2,10 @@ This rule ensures that the `bpmn:Process` element is assigned a meaningful, desc
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `info`  |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `info`  |
+| `strict`      | `warn`  |
 
 ### Code example that will trigger the rule
 ```XML
@@ -20,3 +20,5 @@ This rule ensures that the `bpmn:Process` element is assigned a meaningful, desc
 ```
 
 ## See also/Related
+
+- [`process-with-default-id`](process%E2%80%90with%E2%80%90default%E2%80%90id)
