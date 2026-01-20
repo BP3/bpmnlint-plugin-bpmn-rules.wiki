@@ -25,4 +25,4 @@ For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 ```
 
 ## See also/Related
-[`inclusive-gateway-has-default-flow`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/exclusive%E2%80%90gateway%E2%80%90has%E2%80%90default%E2%80%90flow)
+[`inclusive-gateway-has-default-flow`](inclusive%E2%80%90gateway%E2%80%90has%E2%80%90default%E2%80%90flow)
