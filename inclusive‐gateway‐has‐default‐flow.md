@@ -5,9 +5,8 @@ For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 
 | Ruleset           | Level   |
 |-------------------|---------|
-| `all`             | `info` |
-| `getting-started` | `info` |
-| `advanced`        | `warn` |
+| `recommended`     | `info` |
+| `strict`          | `warn` |
 
 ### Code example that will trigger the rule
 ```XML
