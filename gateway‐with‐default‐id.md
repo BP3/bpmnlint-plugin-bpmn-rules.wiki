@@ -6,6 +6,7 @@ This rule ensures that the `bpmn:Gateway` element is assigned a meaningful techn
 |-------------|---------|
 | All         | `info`  |
 | Recommended | `info`  |
+| Strict      | `warn`  |
 
 ### Code example that will trigger the rule
 ```XML
