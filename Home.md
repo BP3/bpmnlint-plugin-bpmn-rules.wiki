@@ -54,7 +54,7 @@ individual rules for each element type so that you can apply them in the way(s) 
 - [`lane-with-default-id`](lane-with-default-id) - Unapproved
 - [`message-flow-with-default-id`](message-flow-with-default-id) - Unapproved
 - [`participant-with-default-id`](participant-with-default-id) - Unapproved
-- [`process-with-default-id`](process-with-default-id) - Unapproved
+- [`process-with-default-id`](process%E2%80%90with%E2%80%90default%E2%80%90id)
 - [`sequence-flow-with-default-id`](sequence-flow-with-default-id) - Unapproved
 - [`subprocess-with-default-id`](subprocess-with-default-id) - Unapproved
 
