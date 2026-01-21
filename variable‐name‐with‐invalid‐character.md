@@ -6,6 +6,7 @@ This rule checks all Zeebe Input/Output Mappings and Script Result Variables for
 |-------------|---------|
 | All         | `info`  |
 | Recommended | `info`  |
+| Strict      | `error`  |
 
 
 ### Code example that will trigger the rule
