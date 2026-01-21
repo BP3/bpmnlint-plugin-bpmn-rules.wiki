@@ -12,11 +12,10 @@ By enforcing "Zeebe User Task" implementation, we ensure consistent behaviour ac
 ## Ruleset(s)
 For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `error` |
-| Strict      | `error` |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `error` |
+| `strict`      | `error` |
 
 ### Code example that will trigger the rule
 ```XML
