@@ -6,6 +6,7 @@ This rule ensures that the `bpmn:Activity` element is assigned a meaningful tech
 |-------------|---------|
 | All         | `info`  |
 | Recommended | `info`  |
+| Strict      | `error`  |
 
 ### Code example that will trigger the rule
 ```XML
