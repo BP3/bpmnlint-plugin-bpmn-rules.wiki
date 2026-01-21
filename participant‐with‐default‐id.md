@@ -5,7 +5,7 @@ This rule ensures that the `bpmn:Participant` element is assigned a meaningful t
 | Ruleset     | Level   |
 |-------------|---------|
 | All         | `info`  |
-| Recommended | `info`  |
+| Recommended | `off`   |
 | Strict      | `info`  |
 
 ### Code example that will trigger the rule
