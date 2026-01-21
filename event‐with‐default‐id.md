@@ -15,6 +15,7 @@ This rule also works for the following event types as well
 |-------------|---------|
 | All         | `info`  |
 | Recommended | `info`  |
+| Strict      | `warn`  |
 
 ### Code example that will trigger the rule
 ```XML
