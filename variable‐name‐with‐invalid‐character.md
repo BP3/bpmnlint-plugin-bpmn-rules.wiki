@@ -2,10 +2,12 @@ This rule checks all Zeebe Input/Output Mappings and Script Result Variables for
 
 ## Ruleset(s)
 
-| Ruleset       | Level   |
-|---------------|---------|
-| `recommended` | `warn`  |
-| `strict`      | `error` |
+| Ruleset     | Level   |
+|-------------|---------|
+| All         | `info`  |
+| Recommended | `warn`  |
+| Strict      | `error` |
+
 
 
 ### Code example that will trigger the rule
