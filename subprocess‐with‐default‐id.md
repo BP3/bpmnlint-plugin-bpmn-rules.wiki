@@ -2,11 +2,10 @@ This rule ensures that the `bpmn:SubProcess` element is assigned a meaningful te
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `info`  |
-| Strict      | `warn`  |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `info`  |
+| `strict`      | `warn`  |
 
 ### Code example that will trigger the rule
 ```XML
@@ -25,3 +24,4 @@ This rule ensures that the `bpmn:SubProcess` element is assigned a meaningful te
 ```
 
 ## See also/Related
+None.
