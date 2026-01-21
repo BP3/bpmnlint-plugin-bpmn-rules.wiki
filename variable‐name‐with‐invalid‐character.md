@@ -2,11 +2,10 @@ This rule checks all Zeebe Input/Output Mappings and Script Result Variables for
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `warn`  |
-| Strict      | `error` |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `warn`  |
+| `strict`      | `error` |
 
 
 ### Code example that will trigger the rule
@@ -34,3 +33,4 @@ This rule checks all Zeebe Input/Output Mappings and Script Result Variables for
 ```
 
 ## See also/Related
+None.
