@@ -55,7 +55,7 @@ individual rules for each element type so that you can apply them in the way(s) 
 - [`message-flow-with-default-id`](message%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`participant-with-default-id`](participant%E2%80%90with%E2%80%90default%E2%80%90id)
 - [`process-with-default-id`](process%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
-- [`sequence-flow-with-default-id`](sequence%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
+- [`sequence-flow-with-default-id`](sequence%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id)
 - [`subprocess-with-default-id`](subprocess%E2%80%90with%E2%80%90default%E2%80%90id)
 
 ### Deprecated
