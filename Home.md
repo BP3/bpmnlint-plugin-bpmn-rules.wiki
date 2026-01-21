@@ -50,7 +50,7 @@ individual rules for each element type so that you can apply them in the way(s) 
 
 - [`activity-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/activity%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`event-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/event%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
-- [`gateway-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/gateway%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
+- [`gateway-with-default-id`](gateway%E2%80%90with%E2%80%90default%E2%80%90id)
 - [`lane-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/lane%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`message-flow-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/message%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`participant-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/participant%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
