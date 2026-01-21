@@ -1,4 +1,5 @@
 This rule ensures that every User Task has at least one form of assignment defined: an Assignee, Candidate Groups, or Candidate Users.
+It is not required for all these fields to be populated every time, it's valid to have just one of them populated.
 
 ## Ruleset(s)
 
