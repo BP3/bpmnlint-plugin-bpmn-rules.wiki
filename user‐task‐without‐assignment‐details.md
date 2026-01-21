@@ -5,7 +5,8 @@ This rule ensures that every User Task has at least one form of assignment defin
 | Ruleset     | Level   |
 |-------------|---------|
 | All         | `info`  |
-| Recommended | `info`  |
+| Recommended | `warn`  |
+| Strict      | `error` |
 
 ### Code example that will trigger the rule
 ```XML
