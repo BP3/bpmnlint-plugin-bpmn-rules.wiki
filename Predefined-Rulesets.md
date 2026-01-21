@@ -1,11 +1,15 @@
 Individually configuring the rules is relatively onerous when getting started.
-So, to facilitate new users when getting started a number of predefined rulesets are provided. 
+So, to facilitate new users a number of predefined rulesets are provided. 
 
 Each ruleset lists both the recommended rules and the level at which they should report, e.g. `error`, `warn`, `info` or `off` to disable the rule altogether.
 
 1. `all` - all rules included 
 1. `recommended` - not too strict and therefore not too noisy - to get you started
 1. `strict` - more like what regular users should feel comfortable with
+
+The table below gives an illustration of how the levels are set for the individual rulesets. For the current levels you should check the contents of the [index.js](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/blob/main/index.js) file in the main repo.
+
+### Illustration
 
 | Rule                                        | `recommended`     | `strict`   |
 |---------------------------------------------|-------------------|------------|
