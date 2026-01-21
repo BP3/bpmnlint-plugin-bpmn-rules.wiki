@@ -26,4 +26,4 @@ This rule ensures that the `bpmn:Process` element is assigned a meaningful techn
 
 ## See also/Related
 
-- [`process-with-default-name`](process%E2%80%90with%E2%80%90default%E2%80%90name)
+- [`process-with-empty-name`](process%E2%80%90with%E2%80%90empty%E2%80%90name)
