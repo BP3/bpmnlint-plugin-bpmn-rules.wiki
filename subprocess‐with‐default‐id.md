@@ -6,6 +6,7 @@ This rule ensures that the `bpmn:SubProcess` element is assigned a meaningful te
 |-------------|---------|
 | All         | `info`  |
 | Recommended | `info`  |
+| Strict      | `warn`  |
 
 ### Code example that will trigger the rule
 ```XML
