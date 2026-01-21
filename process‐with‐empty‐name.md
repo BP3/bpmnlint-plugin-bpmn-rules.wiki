@@ -6,7 +6,7 @@ This rule ensures that the `bpmn:Process` element is assigned a meaningful, desc
 |---------------|---------|
 | All           | `info`  |
 | Recommended   | `info`  |
-| Strict        | `warn`  |
+| Strict        | `error` |
 
 ### Code example that will trigger the rule
 ```XML
