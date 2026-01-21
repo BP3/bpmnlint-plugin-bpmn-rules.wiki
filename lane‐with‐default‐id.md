@@ -2,11 +2,10 @@ This rule ensures that the `bpmn:Lane` element is assigned a meaningful technica
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `off`   |
-| Strict      | `info`  |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `off`   |
+| `strict`      | `info`  |
 
 ### Code example that will trigger the rule
 ```XML
@@ -32,3 +31,4 @@ This rule ensures that the `bpmn:Lane` element is assigned a meaningful technica
 ```
 
 ## See also/Related
+None.
