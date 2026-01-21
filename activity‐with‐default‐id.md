@@ -2,11 +2,10 @@ This rule ensures that the `bpmn:Activity` element is assigned a meaningful tech
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `info`  |
-| Strict      | `error` |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `info`  |
+| `strict`      | `error` |
 
 ### Code example that will trigger the rule
 ```XML
@@ -25,3 +24,4 @@ This rule ensures that the `bpmn:Activity` element is assigned a meaningful tech
 ```
 
 ## See also/Related
+None.
