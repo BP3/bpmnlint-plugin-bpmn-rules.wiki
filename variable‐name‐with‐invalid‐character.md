@@ -5,7 +5,7 @@ This rule checks all Zeebe Input/Output Mappings and Script Result Variables for
 | Ruleset     | Level   |
 |-------------|---------|
 | All         | `info`  |
-| Recommended | `info`  |
+| Recommended | `warn`  |
 | Strict      | `error` |
 
 
