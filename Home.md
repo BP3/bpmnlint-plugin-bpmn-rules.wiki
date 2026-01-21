@@ -64,8 +64,8 @@ individual rules for each element type so that you can apply them in the way(s) 
 
 ## Validating connections
 
-- [`exclusive-gateway-has-default-flow`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/exclusive%E2%80%90gateway%E2%80%90has%E2%80%90default%E2%80%90flow) - Unapproved
-- [`inclusive-gateway-has-default-flow`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/inclusive%E2%80%90gateway%E2%80%90has%E2%80%90default%E2%80%90flow) - Unapproved
+- [`exclusive-gateway-has-default-flow`](exclusive%E2%80%90gateway%E2%80%90has%E2%80%90default%E2%80%90flow)
+- [`inclusive-gateway-has-default-flow`](inclusive%E2%80%90gateway%E2%80%90has%E2%80%90default%E2%80%90flow)
 
 ## Validating worker tasks
 
