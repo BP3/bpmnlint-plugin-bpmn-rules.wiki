@@ -5,7 +5,7 @@ This rule ensures that the `bpmn:SequenceFlow` element is assigned a meaningful 
 | Ruleset     | Level   |
 |-------------|---------|
 | All         | `info`  |
-| Recommended | `info`  |
+| Recommended | `off`   |
 | Strict      | `info`  |
 
 ### Code example that will trigger the rule
