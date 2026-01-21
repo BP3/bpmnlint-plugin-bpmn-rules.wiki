@@ -8,8 +8,9 @@ This rule ensures that the `bpmn:Process` element is assigned a meaningful techn
 
 | Ruleset           | Level   | Notes |
 |-------------------|---------|-------|
-| `recommended`     | `info`  |       |
-| `strict`          | `error` | BP3 _strongly_ recommends against using default IDs for processes |
+| All               | `info`  |       |
+| Recommended       | `error` |       }
+| Strict            | `error` | BP3 _strongly_ recommends against using default IDs for processes |
 
 ### Code example that will trigger the rule
 ```XML
