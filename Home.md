@@ -27,7 +27,7 @@ We have sub-divided the rules into the following categories
 - [`message-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/message%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
 - [`process-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/process%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
 - [`signal-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/signal%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
-- [`variable-name-with-invalid-character`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/variable%E2%80%90name%E2%80%90with%E2%80%90invalid%E2%80%90character) - Unapproved
+- [`variable-name-with-invalid-character`](variable%E2%80%90name%E2%80%90with%E2%80%90invalid%E2%80%90character)
 
 ## Validating IDs
 Having unique IDs for individual BPMN elements is a necessary aspect of the underlying BPMN implementation. 
