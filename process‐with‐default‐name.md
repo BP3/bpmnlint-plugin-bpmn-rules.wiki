@@ -4,6 +4,7 @@ This rule ensures that the `bpmn:Process` element is assigned a meaningful, desc
 
 | Ruleset       | Level   |
 |---------------|---------|
+| `all`         | `info`  |
 | `recommended` | `info`  |
 | `strict`      | `warn`  |
 
