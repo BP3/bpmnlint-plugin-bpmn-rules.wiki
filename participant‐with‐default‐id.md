@@ -2,11 +2,10 @@ This rule ensures that the `bpmn:Participant` element is assigned a meaningful t
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `off`   |
-| Strict      | `info`  |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `off`   |
+| `strict`      | `info`  |
 
 ### Code example that will trigger the rule
 ```XML
@@ -23,3 +22,4 @@ This rule ensures that the `bpmn:Participant` element is assigned a meaningful t
 ```
 
 ## See also/Related
+None.
