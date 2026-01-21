@@ -4,9 +4,9 @@ This rule ensures that the `bpmn:Message` element has a manually defined and sig
 
 | Ruleset           | Level   |
 |-------------------|---------|
-| `all`             | `info`  |
-| `recommended`     | `warn`  |
-| `strict`          | `error` |
+| All               | `info`  |
+| Recommended       | `warn`  |
+| Strict            | `error` |
 
 ### Code example that will trigger the rule
 ```XML
