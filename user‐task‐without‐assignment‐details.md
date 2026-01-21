@@ -3,11 +3,10 @@ It is not required for all these fields to be populated every time, it's valid t
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `warn`  |
-| Strict      | `error` |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `warn`  |
+| `strict`      | `error` |
 
 ### Code example that will trigger the rule
 ```XML
@@ -29,3 +28,5 @@ It is not required for all these fields to be populated every time, it's valid t
 ```
 
 ## See also/Related
+
+None
