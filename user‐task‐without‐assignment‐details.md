@@ -28,5 +28,4 @@ It is not required for all these fields to be populated every time, it's valid t
 ```
 
 ## See also/Related
-
-None
+None.
