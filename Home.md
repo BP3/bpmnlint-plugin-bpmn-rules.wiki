@@ -22,11 +22,11 @@ We have sub-divided the rules into the following categories
 
 ## Validating names
 
-- [`error-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/error%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
-- [`escalation-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/escalation%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
-- [`message-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/message%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
-- [`process-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/process%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
-- [`signal-with-default-name`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/signal%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
+- [`error-with-default-name`](error%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
+- [`escalation-with-default-name`](escalation%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
+- [`message-with-default-name`](message%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
+- [`process-with-default-name`](process%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
+- [`signal-with-default-name`](signal%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
 - [`variable-name-with-invalid-character`](variable%E2%80%90name%E2%80%90with%E2%80%90invalid%E2%80%90character)
 
 ## Validating IDs
@@ -48,15 +48,15 @@ Although we tried to have a rule that 'might' suit everyone (see `artifact-with-
 what we eventually realised is that there is no one-size-fits-all here. So, instead we have provided 
 individual rules for each element type so that you can apply them in the way(s) that work for you.
 
-- [`activity-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/activity%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
-- [`event-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/event%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
+- [`activity-with-default-id`](activity%E2%80%90with%E2%80%90default%E2%80%90id)
+- [`event-with-default-id`](event%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`gateway-with-default-id`](gateway%E2%80%90with%E2%80%90default%E2%80%90id)
 - [`lane-with-default-id`](lane%E2%80%90with%E2%80%90default%E2%80%90id)
-- [`message-flow-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/message%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
+- [`message-flow-with-default-id`](message%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 - [`participant-with-default-id`](participant%E2%80%90with%E2%80%90default%E2%80%90id)
-- [`process-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/process%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
-- [`sequence-flow-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/sequence%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
-- [`subprocess-with-default-id`](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/subprocess%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
+- [`process-with-default-id`](process%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
+- [`sequence-flow-with-default-id`](sequence%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
+- [`subprocess-with-default-id`](subprocess%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
 
 ### Deprecated
 
