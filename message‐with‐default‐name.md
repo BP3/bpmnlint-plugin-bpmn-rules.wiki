@@ -5,8 +5,8 @@ This rule ensures that the `bpmn:Message` element has a manually defined and sig
 | Ruleset           | Level   |
 |-------------------|---------|
 | `all`             | `info`  |
-| `getting-started` | `warn`  |
-| `advanced`        | `error` |
+| `recommended`     | `warn`  |
+| `strict`          | `error` |
 
 ### Code example that will trigger the rule
 ```XML
