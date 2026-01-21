@@ -3,10 +3,11 @@ This rule ensures that every Exclusive Gateway (XOR) that branches into multiple
 ## Ruleset(s)
 For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 
-| Ruleset           | Level   |
-|-------------------|---------|
-| `recommended`     | `info` |
-| `strict`          | `warn` |
+| Ruleset     | Level   |
+|-------------|---------|
+| All         | `info`  |
+| Recommended | `info`  |
+| Strict      | `warn`  |
 
 ### Code example that will trigger the rule
 ```XML
