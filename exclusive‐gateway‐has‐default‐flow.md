@@ -1,8 +1,8 @@
 This rule ensures that every Exclusive Gateway (XOR) that branches into multiple paths (i.e. more than one) has a default sequence flow defined.
 
-<img width="583" height="243" src="https://github.com/user-attachments/assets/66a751c7-b38b-4df3-89f3-b920af7a8259" />
+<img width="837" height="282" src="https://github.com/user-attachments/assets/0be35cc7-6e00-457b-8abe-c8a636a3bcec" />
 
-<img width="558" height="243" src="https://github.com/user-attachments/assets/01a98bea-2514-4723-b35e-e37699509bc8" />
+<img width="711" height="281" src="https://github.com/user-attachments/assets/44507eed-c899-4529-bcb0-20c1a366983b" />
 
 ## Ruleset(s)
 For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
