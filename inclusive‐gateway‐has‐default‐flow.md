@@ -2,7 +2,7 @@ This rule ensures that every Inclusive Gateway (OR) that branches into multiple 
 
 <img width="886" height="285" src="https://github.com/user-attachments/assets/3f4b3490-0921-4248-9b10-3ed4afe77af2" />
 
-<img width="644" height="289" src="https://github.com/user-attachments/assets/20088961-790e-4775-8425-582bb9d4e27b" />
+<img width="643" height="243" src="https://github.com/user-attachments/assets/1d2b1be2-be27-4918-9ee5-4e626d5334d0" />
 
 ## Ruleset(s)
 For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
