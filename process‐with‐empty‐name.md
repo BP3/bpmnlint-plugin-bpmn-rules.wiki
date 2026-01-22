@@ -2,11 +2,10 @@ This rule ensures that the `bpmn:Process` element is assigned a meaningful, desc
 
 ## Ruleset(s)
 
-| Ruleset       | Level   |
-|---------------|---------|
-| All           | `info`  |
-| Recommended   | `info`  |
-| Strict        | `error` |
+| Ruleset         | Level   |
+|-----------------|---------|
+| `recommended`   | `info`  |
+| `strict`        | `error` |
 
 ### Code example that will trigger the rule
 ```XML
