@@ -1,4 +1,4 @@
-This rule ensures that the `bpmn:Process` element is assigned a meaningful, descriptive name instead of using the auto-generated hash provided by the modeler (e.g.`Process_1s1qrpb`).
+By default, when you create a new process, the name is blank. Where is the name used? Would be good to document where it is used - that makes it much easier to explain why giving it a proper value is necessary.
 
 ## Ruleset(s)
 
