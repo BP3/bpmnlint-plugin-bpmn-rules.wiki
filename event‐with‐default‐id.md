@@ -11,11 +11,10 @@ This rule also works for the following event types as well
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `info`  |
-| Strict      | `warn`  |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `info`  |
+| `strict`      | `warn`  |
 
 ### Code example that will trigger the rule
 ```XML
