@@ -2,11 +2,10 @@ This rule ensures that the `bpmn:MessageFlow` element is assigned a meaningful t
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `info`  |
-| Strict      | `info`  |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `info`  |
+| `strict`      | `info`  |
 
 ### Code example that will trigger the rule
 ```XML
