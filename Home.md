@@ -71,6 +71,7 @@ individual rules for each element type so that you can apply them in the way(s) 
 
 - [`no-job-worker-user-task-implementation-type`](no%E2%80%90job%E2%80%90worker%E2%80%90user%E2%80%90task%E2%80%90implementation%E2%80%90type)
 - [`user-task-without-assignment-details`](user%E2%80%90task%E2%80%90without%E2%80%90assignment%E2%80%90details)
+- [`activity‐without‐type`](activity%E2%80%90without%E2%80%90type) - Unapproved
 
 ## Miscellaneous
 
