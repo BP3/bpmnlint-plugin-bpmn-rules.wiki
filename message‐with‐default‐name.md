@@ -1,4 +1,4 @@
-Some BPMN elements can reference a message to exchange information within the process e.g. `receive tasks`, `intermediate catch events`, `start events`, and `boundary events`, all of which can send or receive information as part of the process flow.
+Some BPMN elements can reference a message to exchange information within the process e.g. (`Receive Tasks`, `Intermediate Catch Events`, `Boundary Events`), all of which can send or receive information as part of the process flow.
 
 Each BPMN element has a unique element ID, which is editable by the user in the modeler.
 
@@ -10,7 +10,7 @@ In contrast, each <bpmn:message> has its own message ID, which is auto-generated
 
 The only part of the message that is user-editable is the message name.
 
-This rule ensures that the `bpmn:Message` element has a manually defined and significant name instead of using auto-generated name (matching the message Id) provided by the modeler (e.g. `Message_316gp6b`).
+This rule ensures that the `bpmn:Message` element has a manually defined and significant name instead of using auto-generated name (matching the message ID) provided by the modeler (e.g. `Message_316gp6b`).
 
 ## Ruleset(s)
 
