@@ -1,4 +1,4 @@
-By default, when you create a new process, the name is blank. Where is the name used? Would be good to document where it is used - that makes it much easier to explain why giving it a proper value is necessary.
+The process name is the human-readable label assigned to a BPMN workflow. By default, when you create a new process, the name is blank. While the process ID is used internally by the engine, the name appears in the Operate dashboard, where workflows such as "Purchase Order Approval" or "Employee Onboarding" are listed, making it important to give the process a descriptive and meaningful value.
 
 ## Ruleset(s)
 
