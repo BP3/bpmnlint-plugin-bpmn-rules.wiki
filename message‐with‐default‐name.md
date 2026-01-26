@@ -14,11 +14,10 @@ This rule ensures that the `bpmn:Message` element has a manually defined and sig
 
 ## Ruleset(s)
 
-| Ruleset           | Level   |
-|-------------------|---------|
-| All               | `info`  |
-| Recommended       | `warn`  |
-| Strict            | `error` |
+| Ruleset             | Level   |
+|---------------------|---------|
+| `recommended`       | `warn`  |
+| `strict`            | `error` |
 
 ### Code example that will trigger the rule
 ```XML
