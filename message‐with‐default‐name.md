@@ -4,7 +4,7 @@ Each BPMN element has a unique element ID, which is editable by the user in the 
 
 <img width="350" height="460" alt="image" src="https://github.com/user-attachments/assets/de77a0a5-e18f-4d37-9d05-fe5f0c505dca" />
 
-In contrast, each `bpmn:message` has its own message ID, which is auto-generated and cannot be viewed or changed in the modeler.
+In contrast, each `bpmn:message` has its own message ID, which is auto-generated and cannot be viewed or changed in the modeler, unless in XML mode.
 
 <img width="805" height="145" alt="image" src="https://github.com/user-attachments/assets/d5db87dd-7565-4835-9a1e-6d4ab7d0340f" />
 
