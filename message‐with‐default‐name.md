@@ -8,7 +8,7 @@ In contrast, each `bpmn:message` has its own message ID, which is auto-generated
 
 <img width="805" height="145" alt="image" src="https://github.com/user-attachments/assets/d5db87dd-7565-4835-9a1e-6d4ab7d0340f" />
 
-The only part of the message that is user-editable is the message name.
+The only part of the message that is user-editable in the Modeler UI is the message name.
 
 This rule ensures that the `bpmn:Message` element has a manually defined and significant name instead of using auto-generated name (matching the message ID) provided by the modeler (e.g. `Message_316gp6b`).
 
