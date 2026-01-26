@@ -1,5 +1,7 @@
 This rule ensures that the `bpmn:Participant` element is assigned a meaningful technical ID instead of using the auto-generated hash provided by the modeler (e.g. `Participant_0gkguwx`).
 
+<img width="910" height="310" src="https://github.com/user-attachments/assets/0ab66896-d27b-4d19-8a42-3c6b4a80c458" />
+
 ## Ruleset(s)
 
 | Ruleset       | Level   |
