@@ -26,7 +26,7 @@ We have sub-divided the rules into the following categories
 - [`escalation-with-default-name`](escalation%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
 - [`message-with-default-name`](message%E2%80%90with%E2%80%90default%E2%80%90name)
 - [`process-with-empty-name`](process%E2%80%90with%E2%80%90empty%E2%80%90name) - Unapproved
-- [`signal-with-default-name`](signal%E2%80%90with%E2%80%90default%E2%80%90name) - Unapproved
+- [`signal-with-default-name`](signal%E2%80%90with%E2%80%90default%E2%80%90name)
 
 ## Validating IDs
 Having unique IDs for individual BPMN elements is a necessary aspect of the underlying BPMN implementation. 
