@@ -16,10 +16,10 @@ This rule ensures that the `bpmn:error` element has a manually defined and signi
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| Recommended | `warn`  |
-| Strict      | `error`  |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `warn`  |
+| `strict`      | `error`  |
 
 ### Code example that will trigger the rule
 ```XML
