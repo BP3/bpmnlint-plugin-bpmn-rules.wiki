@@ -9,6 +9,10 @@ This rule also works for the following event types
 * Signal
 * etc
 
+<img width="601" height="188" src="https://github.com/user-attachments/assets/dcaacead-a6dd-429d-9323-0ad7c95a386e" />
+
+
+
 ## Ruleset(s)
 
 | Ruleset       | Level   |
