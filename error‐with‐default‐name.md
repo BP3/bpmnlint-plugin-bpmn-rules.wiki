@@ -7,12 +7,12 @@ Each BPMN element has a unique element ID, which can be edited by the user in th
 
 In contrast, each `bpmn:error` element has its own error ID, which is auto-generated and cannot be changed in the modeler.
 
-<img width="1003" height="40" alt="image" src="https://github.com/user-attachments/assets/41b8a590-fba7-4c1d-a1a5-8153651072d2" />
+<img width="974" height="32" alt="image" src="https://github.com/user-attachments/assets/282c89a5-fedd-4625-977d-dd921a111907" />
 
 
 The only part of a bpmn:Error element that is user-editable is the error name.
 
-This rule ensures that the `bpmn:Error` element has a manually defined and significant name instead of using auto-generated hash provided by the modeler (e.g. `Error_0h09e3l`).
+This rule ensures that the `bpmn:error` element has a manually defined and significant name instead of using auto-generated hash provided by the modeler (e.g. `Error_0h09e3l`).
 
 ## Ruleset(s)
 
