@@ -8,7 +8,7 @@ In contrast, each `bpmn:signal` element has its own signal ID, which is auto-gen
 
 <img width="647" height="38" alt="image" src="https://github.com/user-attachments/assets/37b25e42-6013-4eb7-a48f-ae2e34ce3ba7" />
 
-The only part of a `bpmn:signal` element that is user-editable is the signal name.
+The only part of a `bpmn:signal` element that is user-editablein the Modeler is the signal name.
 
 This rule ensures that the `bpmn:signal` element has a manually defined and significant name instead of using auto-generated hash provided by the modeler (e.g. `Signal_23t8lvt`).
 
