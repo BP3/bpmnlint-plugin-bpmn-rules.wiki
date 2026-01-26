@@ -31,3 +31,4 @@ This rule ensures that the `bpmn:error` element has a manually defined and signi
 ```
 
 ## See also/Related
+None.
