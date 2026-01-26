@@ -16,7 +16,6 @@ This rule ensures that the `bpmn:escalation` element has a manually defined, sig
 
 | Ruleset     | Level   |
 |-------------|---------|
-| All         | `info`  |
 | Recommended | `info`  |
 | Strict      | `warn`  |
 
