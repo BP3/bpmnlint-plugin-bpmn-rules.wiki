@@ -1,3 +1,17 @@
+Some BPMN elements can reference an error to signal exceptions within a process. Examples include Boundary Events, Throw Events and End Events, which can propagate errors to handle process interruptions or alternative flows.
+
+Each BPMN element has a unique element ID, which can be edited by the user in the modeler.
+
+<img width="456" height="656" alt="image" src="https://github.com/user-attachments/assets/1352b492-b384-46bb-977c-5ea722548fa6" />
+
+
+In contrast, each bpmn:Error element has its own error ID, which is auto-generated and cannot be changed in the modeler.
+
+<img width="1003" height="40" alt="image" src="https://github.com/user-attachments/assets/41b8a590-fba7-4c1d-a1a5-8153651072d2" />
+
+
+The only part of a bpmn:Error element that is user-editable is the error name.
+
 This rule ensures that the `bpmn:Error` element has a manually defined and significant name instead of using auto-generated hash provided by the modeler (e.g. `Error_0h09e3l`).
 
 ## Ruleset(s)
