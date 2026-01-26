@@ -1,6 +1,6 @@
 Some BPMN elements can reference a signal to broadcast or catch events across different parts of a process or even between processes (e.g. `Signal Boundary Events`, `Signal Intermediate Throw Events`, `Signal Intermediate Catch Events`, `Signal Start Events` and `Signal End Events`), which can send or receive signals to coordinate process behavior.
 
-Each BPMN element has a unique element ID, which can be edited by the user in the modeler, `Event_` in the example below.
+Each BPMN element has a unique element ID, which can be edited by the user in the modeler, `Event_0i2fx6p` in the example below.
 
 <img width="474" height="592" alt="image" src="https://github.com/user-attachments/assets/666f660d-ccde-46a7-a201-177db371e021" />
 
