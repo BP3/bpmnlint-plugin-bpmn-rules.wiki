@@ -14,10 +14,10 @@ This rule ensures that the `bpmn:escalation` element has a manually defined, sig
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| Recommended | `info`  |
-| Strict      | `warn`  |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `info`  |
+| `strict`      | `warn`  |
 
 ### Code example that will trigger the rule
 ```XML
