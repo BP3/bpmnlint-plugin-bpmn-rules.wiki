@@ -1,6 +1,6 @@
 Some BPMN elements can reference an escalation to signal conditions that require attention without terminating the process (e.g. `Escalation Boundary Events`, `Intermediate Throw Events` and `Escalation End Events`) which can trigger escalations to notify other parts of the process.
 
-Each BPMN element has a unique element ID, which can be edited by the user in the modeler, `` in the example below.
+Each BPMN element has a unique element ID, which can be edited by the user in the modeler, `Event_1jt` in the example below.
 
 <img width="472" height="605" alt="image" src="https://github.com/user-attachments/assets/9d275299-c7c5-4186-8378-acf68af1e7b8" />
 
