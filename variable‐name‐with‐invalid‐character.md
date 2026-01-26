@@ -1,5 +1,7 @@
 This rule checks all Zeebe Input/Output Mappings and Script Result Variables for naming violations. It prevents the use of whitespace, operators, and leading numbers.
 
+<img width="529" height="318" src="https://github.com/user-attachments/assets/eabc0813-c12b-467f-98d5-48dafc2556a8" />
+
 ## Ruleset(s)
 
 | Ruleset     | Level   |
