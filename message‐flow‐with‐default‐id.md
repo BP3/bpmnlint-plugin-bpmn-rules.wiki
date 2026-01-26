@@ -1,5 +1,7 @@
 This rule ensures that the `bpmn:MessageFlow` element is assigned a meaningful technical ID instead of using the auto-generated hash provided by the modeler (e.g. `Flow_0qwei4j`).
 
+<img width="794" height="346" src="https://github.com/user-attachments/assets/97adf180-8af7-4426-8bf4-c0e937b6165d" />
+
 ## Ruleset(s)
 
 | Ruleset       | Level   |
