@@ -1,6 +1,6 @@
 Some BPMN elements can reference a message to exchange information within the process e.g. (`Receive Tasks`, `Intermediate Catch Events`, `Boundary Events`), all of which can send or receive information as part of the process flow.
 
-Each BPMN element has a unique element ID, which is editable by the user in the modeler, `Activity_` in the example below.
+Each BPMN element has a unique element ID, which is editable by the user in the modeler, `Activity_091om60` in the example below.
 
 <img width="350" height="460" alt="image" src="https://github.com/user-attachments/assets/de77a0a5-e18f-4d37-9d05-fe5f0c505dca" />
 
