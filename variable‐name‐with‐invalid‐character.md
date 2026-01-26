@@ -4,11 +4,10 @@ This rule checks all Zeebe Input/Output Mappings and Script Result Variables for
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `warn`  |
-| Strict      | `error` |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `warn`  |
+| `strict`      | `error` |
 
 
 
