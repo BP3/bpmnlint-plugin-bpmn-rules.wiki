@@ -2,11 +2,10 @@ This rule ensures that the `bpmn:Signal` element has a manually defined and sign
 
 ## Ruleset(s)
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `info`  |
-| Strict      | `warn`  |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `info`  |
+| `strict`      | `warn`  |
 
 ### Code example that will trigger the rule
 ```XML
