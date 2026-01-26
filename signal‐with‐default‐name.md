@@ -4,7 +4,7 @@ Each BPMN element has a unique element ID, which can be edited by the user in th
 
 <img width="474" height="592" alt="image" src="https://github.com/user-attachments/assets/666f660d-ccde-46a7-a201-177db371e021" />
 
-In contrast, each `bpmn:signal` element has its own signal ID, which is auto-generated and cannot be changed in the modeler.
+In contrast, each `bpmn:signal` element has its own signal ID, which is auto-generated and cannot be changed in the modeler, unless in XML mode.
 
 <img width="647" height="38" alt="image" src="https://github.com/user-attachments/assets/37b25e42-6013-4eb7-a48f-ae2e34ce3ba7" />
 
