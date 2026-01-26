@@ -18,7 +18,6 @@ This rule ensures that the `bpmn:error` element has a manually defined and signi
 
 | Ruleset     | Level   |
 |-------------|---------|
-| All         | `info`  |
 | Recommended | `warn`  |
 | Strict      | `error`  |
 
