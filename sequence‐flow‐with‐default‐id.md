@@ -2,6 +2,8 @@ This rule ensures that the `bpmn:SequenceFlow` element is assigned a meaningful 
 
 BP3 does not believe that it is necessary, nor in most cases useful, to name sequence flows. However, you may have a different opinion and so this rule is provided so that you can check sequence flow IDs if that is something that is important to you.
 
+<img width="687" height="227" src="https://github.com/user-attachments/assets/5a727fba-24c8-492c-876d-1734531d74da" />
+
 ## Ruleset(s)
 
 | Ruleset       | Level   |
