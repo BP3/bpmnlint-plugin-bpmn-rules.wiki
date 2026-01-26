@@ -5,7 +5,7 @@ Each BPMN element has a unique element ID, which can be edited by the user in th
 <img width="456" height="656" alt="image" src="https://github.com/user-attachments/assets/1352b492-b384-46bb-977c-5ea722548fa6" />
 
 
-In contrast, each `bpmn:error` element has its own error ID, which is auto-generated and cannot be changed in the modeler.
+In contrast, each `bpmn:error` element has its own error ID, which is auto-generated and cannot be changed in the modeler, `Event_0m8u0lx` in the example below.
 
 <img width="974" height="32" alt="image" src="https://github.com/user-attachments/assets/282c89a5-fedd-4625-977d-dd921a111907" />
 
