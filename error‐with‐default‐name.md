@@ -1,4 +1,4 @@
-Some BPMN elements can reference an error to signal exceptions within a process. Examples include Boundary Events, Throw Events and End Events, which can propagate errors to handle process interruptions or alternative flows.
+Some BPMN elements can reference an error to signal exceptions within a process (e.g. `Error Boundary Events`, `Throw Events` and `Error End Events`), which can propagate errors to handle process interruptions or alternative flows.
 
 Each BPMN element has a unique element ID, which can be edited by the user in the modeler.
 
