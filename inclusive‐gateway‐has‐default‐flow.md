@@ -7,11 +7,10 @@ This rule ensures that every Inclusive Gateway (OR) that branches into multiple 
 ## Ruleset(s)
 For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 
-| Ruleset     | Level   |
-|-------------|---------|
-| All         | `info`  |
-| Recommended | `info`  |
-| Strict      | `warn`  |
+| Ruleset       | Level   |
+|---------------|---------|
+| `recommended` | `info`  |
+| `strict`      | `warn`  |
 
 ### Code example that will trigger the rule
 ```XML
