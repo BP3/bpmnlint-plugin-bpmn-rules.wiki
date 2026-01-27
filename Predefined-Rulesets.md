@@ -21,6 +21,7 @@ The table below gives an illustration of how the levels are set for the individu
 | escalation-with-default-name                | info              | warn       |
 | exclusive-gateway-has-default-flow          | info              | warn       |
 | gateway-with-default-id                     | info              | warn       |
+| inclusive-gateway-with-default-id           | info              | warn       |
 | lane-with-default-id                        | off               | info       |
 | message-flow-with-default-id                | info              | info       |
 | message-with-default-name                   | warn              | error      |
