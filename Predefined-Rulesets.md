@@ -16,9 +16,9 @@ The table below gives an illustration of how the levels are set for the individu
 | activity-with-default-id                    | warn              | error      |
 | activity-without-type                       | info              | info       |
 | artifact-with-default-id                    | off               | off        |
-| event-with-default-id                       | info              | warn       |
 | error-with-default-name                     | warn              | error      |
 | escalation-with-default-name                | info              | warn       |
+| event-with-default-id                       | info              | warn       |
 | exclusive-gateway-has-default-flow          | info              | warn       |
 | gateway-with-default-id                     | info              | warn       |
 | inclusive-gateway-with-default-id           | info              | warn       |
@@ -28,7 +28,7 @@ The table below gives an illustration of how the levels are set for the individu
 | no-job-worker-user-task-implementation-type | error             | error      |
 | participant-with-default-id                 | off               | info       |
 | process-with-default-id                     | error             | error      |
-| process-with-default-name                   | info              | warn       |
+| process-with-empty-name                     | info              | warn       |
 | sequence-flow-with-default-id               | off               | info       |
 | signal-with-default-name                    | info              | warn       |
 | subprocess-with-default-id                  | info              | warn       |
