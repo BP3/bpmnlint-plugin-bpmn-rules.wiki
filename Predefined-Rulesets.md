@@ -3,7 +3,7 @@ So, to facilitate new users a number of predefined rulesets are provided.
 
 Each ruleset lists both the recommended rules and the level at which they should report, e.g. `error`, `warn`, `info` or `off` to disable the rule altogether.
 
-1. `all` - all rules included 
+1. `all` - all rules included, really only defined for internal/testing purposes - not meant for users 
 1. `recommended` - not too strict and therefore not too noisy - to get you started
 1. `strict` - more like what regular users should feel comfortable with
 
