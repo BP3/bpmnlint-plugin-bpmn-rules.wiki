@@ -23,8 +23,6 @@ bpmnlint-plugin-bpmn-rules
 |-- ...
 ```
 
-<br/>
-
 ## 2. Write the test code using the template for it
 
 A spec file must always include:
@@ -33,10 +31,7 @@ A spec file must always include:
   * Valid test specifications
   * Invalid test specifications
 
-<br/>
-<br/>
-
-A **valid test specification** must only have a **name** and the **xml fragment** to be tested as follows:
+A **valid test specification** only requires a **name** and the **xml fragment** to be tested as follows:
 
 ```javascript
 {
