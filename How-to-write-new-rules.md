@@ -41,6 +41,8 @@ When writing your logic, keep these principles in mind:
 
 - Extension Elements (aka Zeebe Extensions): For Camunda-specific properties (like Zeebe assignments), iterate through `node.extensionElements.values`.
 
+[Joe] Do we want to provide an example?
+
 <br/>
 
 ## 3. Testing Rules
