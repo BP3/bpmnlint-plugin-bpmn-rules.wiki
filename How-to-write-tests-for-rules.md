@@ -7,8 +7,6 @@ The steps are as follows:
 1. Create the test specification file
 2. Write the test code using the template for it
 
-<br/>
-
 ## 1. Create the test specification file
 
 Assuming the rule has the name `<rulename>` in the `rules` directory, create the corresponding test specification by adding a file  named `<rulename>.spec.js` in the `test` directory:
