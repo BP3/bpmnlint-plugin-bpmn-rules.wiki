@@ -2,6 +2,7 @@ This rule ensures that every Exclusive Gateway (XOR) that branches into multiple
 
 <img width="837" height="282" src="https://github.com/user-attachments/assets/0be35cc7-6e00-457b-8abe-c8a636a3bcec" />
 
+This rule will flag the following scenario as failing the test
 <img width="711" height="281" src="https://github.com/user-attachments/assets/44507eed-c899-4529-bcb0-20c1a366983b" />
 
 ## Ruleset(s)
