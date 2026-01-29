@@ -3,8 +3,7 @@ Writing new rules requires taking a few elements into account:
 2. Developing the logic
 3. Testing Rules
 4. Register the Rule
-5. Update the README
-6. Create Individual Documentation
+5. Update the Documentation Wiki
 
 ## 1. Rule Structure
 Every rule is a JavaScript module located in `/rules/`. A rule consists of a `check` function that the linter calls as it "walks" the BPMN tree.
@@ -30,8 +29,6 @@ module.exports = function() {
 };
 ```
 
-<br/>
-
 ## 2. Developing the Logic
 When writing your logic, keep these principles in mind:
 
@@ -43,28 +40,14 @@ When writing your logic, keep these principles in mind:
 
 [Joe] Do we want to provide an example?
 
-<br/>
-
 ## 3. Testing Rules
 See [How to write tests for rules](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/How-to-write-tests-for-rules)
-
-<br/>
 
 ## 4. Register the Rule
 1. Export: Add your rule to `/index.js`.
 2. Config: Add the rule to each ruleset configuration that can be used in `.bpmnlintrc` - set the severity to either one of `off`, `info`, `warn`, or `error`.
 
-<br/><br/>
-
-[Filipe] The readme is to be deprecated and replaced by the Wiki.
-## 5. Update the README
-To ensure users can see the current capabilities of the package, you must add the rule to the table in the main `README.md`.
-- Location: The "The rules included in this package" table.
-- Format: Use backticks for the rule name and provide a concise one-sentence description.
-
-<br/>
-
-## 6. Create Individual Documentation
+## 5. Update the Documentation Wiki
 Create a dedicated Wiki page - also using Markdown - following the BP3 standard:
 
 Rationale: Explain the business & technical "Why" for the rule.
