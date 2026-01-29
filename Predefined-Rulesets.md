@@ -28,7 +28,7 @@ The table below gives an illustration of how the levels are set for the individu
 | no-job-worker-user-task-implementation-type | error             | error      |
 | participant-with-default-id                 | off               | info       |
 | process-with-default-id                     | error             | error      |
-| process-with-empty-name                     | info              | warn       |
+| process-with-empty-name                     | info              | error      |
 | sequence-flow-with-default-id               | off               | info       |
 | signal-with-default-name                    | info              | warn       |
 | subprocess-with-default-id                  | info              | warn       |
