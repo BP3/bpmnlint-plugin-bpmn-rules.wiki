@@ -2,6 +2,7 @@ This rule ensures that every Inclusive Gateway (OR) that branches into multiple 
 
 <img width="676" height="248" src="https://github.com/user-attachments/assets/e0245e7c-805c-402f-8748-eb6e24b5543b" />
 
+This example will result in the test failing
 <img width="580" height="284" src="https://github.com/user-attachments/assets/7286b140-9a3e-44cf-bdc3-b9385f1094ed" />
 
 ## Ruleset(s)
