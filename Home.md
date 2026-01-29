@@ -25,7 +25,7 @@ We have sub-divided the rules into the following categories
 - [`error-with-default-name`](error%E2%80%90with%E2%80%90default%E2%80%90name)
 - [`escalation-with-default-name`](escalation%E2%80%90with%E2%80%90default%E2%80%90name)
 - [`message-with-default-name`](message%E2%80%90with%E2%80%90default%E2%80%90name)
-- [`process-with-empty-name`](process%E2%80%90with%E2%80%90empty%E2%80%90name) - Unapproved
+- [`process-with-empty-name`](process%E2%80%90with%E2%80%90empty%E2%80%90name)
 - [`signal-with-default-name`](signal%E2%80%90with%E2%80%90default%E2%80%90name)
 
 ## Validating IDs
