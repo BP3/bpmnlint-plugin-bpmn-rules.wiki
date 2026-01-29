@@ -48,7 +48,7 @@ what we eventually realised is that there is no one-size-fits-all here. So, inst
 individual rules for each element type so that you can apply them in the way(s) that work for you.
 
 - [`activity-with-default-id`](activity%E2%80%90with%E2%80%90default%E2%80%90id)
-- [`event-with-default-id`](event%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
+- [`event-with-default-id`](event%E2%80%90with%E2%80%90default%E2%80%90id)
 - [`gateway-with-default-id`](gateway%E2%80%90with%E2%80%90default%E2%80%90id)
 - [`lane-with-default-id`](lane%E2%80%90with%E2%80%90default%E2%80%90id)
 - [`message-flow-with-default-id`](message%E2%80%90flow%E2%80%90with%E2%80%90default%E2%80%90id)
