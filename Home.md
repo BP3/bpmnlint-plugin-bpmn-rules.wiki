@@ -5,6 +5,7 @@
 - [Getting Started](Recommended-.bpmnlintrc-settings-for-getting-started)
   - [Predefined rulesets](Predefined-Rulesets)
   - [Advanced rule selection](Advanced-settings-for-.bpmnlintrc-file)
+  - [Camunda versioning](Camunda Versioning)
 
 ## For Rule Developers
 
