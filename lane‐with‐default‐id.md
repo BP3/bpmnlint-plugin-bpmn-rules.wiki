@@ -5,10 +5,12 @@ This rule ensures that the `bpmn:Lane` element is assigned a meaningful technica
 
 ## Ruleset(s)
 
-| Ruleset       | Level   |
-|---------------|---------|
-| `recommended` | `off`   |
-| `strict`      | `info`  |
+| Ruleset        | Recommended | Strict |
+|----------------|-------------|--------|
+| `8.5`          | `off`       | `warn` |
+| `8.6`          | `off`       | `warn` |
+| `8.7`          | `off`       | `warn` |
+| `8.8`(default) | `off`       | `warn` |
 
 ### Code example that will trigger the rule
 ```XML
