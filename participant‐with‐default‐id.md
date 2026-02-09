@@ -4,10 +4,12 @@ This rule ensures that the `bpmn:Participant` element is assigned a meaningful t
 
 ## Ruleset(s)
 
-| Ruleset       | Level   |
-|---------------|---------|
-| `recommended` | `off`   |
-| `strict`      | `info`  |
+| Ruleset        | Recommended | Strict |
+|----------------|-------------|--------|
+| `8.5`          | `off`       | `info` |
+| `8.6`          | `off`       | `info` |
+| `8.7`          | `off`       | `info` |
+| `8.8`(default) | `off`       | `info` |
 
 ### Code example that will trigger the rule
 ```XML
