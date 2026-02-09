@@ -5,13 +5,12 @@ This rule ensures that the `bpmn:Activity` element is assigned a meaningful tech
 
 ## Ruleset(s)
 
-| Ruleset       | Recommended | Strict |
-|---------------|-------------|--------|
-| `8.5` | `info`  | `info`  |
-| `8.6` | `error` | `error` |
-| `8.7` | `error` | `error` |
-| `8.8` | `error` | `error` |
-| `8.9` (default) | `error` | `error` |
+| Ruleset        | Recommended | Strict  |
+|----------------|-------------|---------|
+| `8.5`          | `warn`      | `error` |
+| `8.6`          | `warn`      | `error` |
+| `8.7`          | `warn`      | `error` |
+| `8.8`(default) | `warn`      | `error` |
 
 ### Code example that will trigger the rule
 ```XML
