@@ -11,14 +11,14 @@ This rule also works for the following event types
 
 <img width="601" height="188" src="https://github.com/user-attachments/assets/dcaacead-a6dd-429d-9323-0ad7c95a386e" />
 
-
-
 ## Ruleset(s)
 
-| Ruleset       | Level   |
-|---------------|---------|
-| `recommended` | `info`  |
-| `strict`      | `warn`  |
+| Ruleset        | Recommended | Strict |
+|----------------|-------------|--------|
+| `8.5`          | `info`      | `warn` |
+| `8.6`          | `info`      | `warn` |
+| `8.7`          | `info`      | `warn` |
+| `8.8`(default) | `info`      | `warn` |
 
 ### Code example that will trigger the rule
 ```XML
