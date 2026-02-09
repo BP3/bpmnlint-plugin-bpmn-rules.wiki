@@ -25,7 +25,7 @@ The table below gives an illustration of how the levels are set for the individu
 | lane-with-default-id                        | off               | info       |
 | message-flow-with-default-id                | info              | info       |
 | message-with-default-name                   | warn              | error      |
-| no-job-worker-user-task-implementation-type | error             | error      |
+| no-job-worker-user-task-implementation-type | off               | off        |
 | participant-with-default-id                 | off               | info       |
 | process-with-default-id                     | error             | error      |
 | process-with-empty-name                     | info              | error      |
