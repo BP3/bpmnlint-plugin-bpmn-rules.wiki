@@ -2,27 +2,42 @@
 The plugin provides Camunda-specific versioned configurations (e.g., camunda-8-7, camunda-8-8). These allow you to lint your BPMN processes against the specific constraints of the Camunda platform version you are targeting. 
 
 ### How it Works
-The configurations use an accumulative approach to rule application:
-* Foundation: The `recommended` ruleset serves as the primary baseline for all versioned configs.
-* The Chain: Rules are inherited in a progression: `camunda-8-8` inherits from `camunda-8-7`, which inherits from `camunda-8-6`, which in turn builds on `recommended`.
-* Implementation: In the code, we use a `ruleArrays` object to manage these sets. We use the JavaScript spread operator (`...`) and `.filter()` to ensure that specific rules are overridden while preserving the rest of the inherited baseline.
+The configurations use a structured, evolutionary approach to manage rules:
+* The Foundations(`-base`): All rules are initially defined in `recommended-base` and `strict-base`. These serve as the "immutable" starting points.
+* The Chain: Versions follow the platform's actual release evolution. Rules are inherited and modified in a progression:
+`8.5` $\rightarrow$ `8.6` $\rightarrow$ `8.7` $\rightarrow$ `8.8`.
+* Implementation: The code uses a `ruleArrays` object to manage these sets. By using the JavaScript spread operator (`...`) and `.filter()`, we ensure that each version builds directly on the logic of the previous one while applying specific overrides.
+* The Alias: The standard `recommended` and `strict` configurations are automatically aliased to the latest version.
 
 ### Version-Specific Behavior 
 Versions allow us to precisely adjust rule severity as the platform evolves, particularly for migration paths:
 
-`no-job-worker-user-task-implementation-type:`
-* In 8.6, this is set to `off` to allow users a transition period during migration to Zeebe User Tasks.
-* In 8.7+, this is escalated to an `error` as the platform moves to enforce native implementations.
+**Rule**`no-job-worker-user-task-implementation-type`:
+* camunda-8-5: Set to `info` to introduce the new native implementation.
+* camunda-8-6: Set to `warn` to signal the deprecation of Job Workers for User Tasks.
+* camunda-8-7 & camunda-8-8: Escalated to `error` as the platform enforces native implementations.
 
-`user-task-without-assignment-details:` This is a `warn` in the `recommended` baseline but can be escalated in versioned configs to support stricter requirements.
-
+**Rule**`user-task-without-assignment-details`: 
+* Up to camunda-8.7: Functions as a `warn` or `error` to ensure tasks aren't unassigned.
+* camunda-8-8: Explicitly set to `off`. This supports the introduction of Task Listeners, where assignments are often handled dynamically at runtime rather than statically in the BPMN.
 
 ### Usage
-To target a specific version, add it to your `.bpmnlintrc` file. You do not need to include `recommended` manually, as it is already included.
+To target a specific version, add it to your `.bpmnlintrc` file.
+
+**Using the Latest Version(camunda-8-8):**
 ```JSON
 {
   "extends": [
-    "plugin:bpmn-rules/camunda-8-8"
+    "plugin:@bp3/bpmnlint-plugin-bpmn-rules/strict"
+  ]
+}
+```
+
+**Targeting a Specific Version(ex., camunda-8-6):**
+```JSON
+{
+  "extends": [
+    "plugin:@bp3/bpmnlint-plugin-bpmn-rules/camunda-8-6-recommended"
   ]
 }
 ```
