@@ -6,10 +6,12 @@ BP3 does not believe that it is necessary, nor in most cases useful, to name seq
 
 ## Ruleset(s)
 
-| Ruleset       | Level   |
-|---------------|---------|
-| `recommended` | `off`   |
-| `strict`      | `off`   |
+| Ruleset        | Recommended | Strict |
+|----------------|-------------|--------|
+| `8.5`          | `off`       | `info` |
+| `8.6`          | `off`       | `info` |
+| `8.7`          | `off`       | `info` |
+| `8.8`(default) | `off`       | `info` |
 
 ### Code example that will trigger the rule
 ```XML
