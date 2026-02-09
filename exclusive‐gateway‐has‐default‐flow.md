@@ -8,10 +8,12 @@ This rule will flag the following scenario as failing the test
 ## Ruleset(s)
 For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 
-| Ruleset       | Level   |
-|---------------|---------|
-| `recommended` | `info`  |
-| `strict`      | `warn`  |
+| Ruleset        | Recommended | Strict |
+|----------------|-------------|--------|
+| `8.5`          | `info`      | `warn` |
+| `8.6`          | `info`      | `warn` |
+| `8.7`          | `info`      | `warn` |
+| `8.8`(default) | `info`      | `warn` |
 
 ### Code example that will trigger the rule
 ```XML
