@@ -14,10 +14,11 @@ This rule ensures that the `bpmn:signal` element has a manually defined and sign
 
 ## Ruleset(s)
 
-| Ruleset       | Level   |
-|---------------|---------|
-| `recommended` | `info`  |
-| `strict`      | `warn`  |
+|----------------|-------------|--------|
+| `8.5`          | `info`      | `warn` |
+| `8.6`          | `info`      | `warn` |
+| `8.7`          | `info`      | `warn` |
+| `8.8`(default) | `info`      | `warn` |
 
 ### Code example that will trigger the rule
 ```XML
