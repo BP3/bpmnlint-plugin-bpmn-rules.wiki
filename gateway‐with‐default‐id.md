@@ -1,4 +1,4 @@
-This rule ensures that the `bpmn:Gateway` element is assigned a meaningful technical ID instead of using a placeholder identifier provided by the modeler (e.g. `Gateway_0hdljrh`).
+This rule ensures that the `bpmn:Gateway` element is assigned a meaningful technical ID instead of using a Camunda-generated ID (e.g. `Gateway_0hdljrh`).
 
 <img width="720" height="213" src="https://github.com/user-attachments/assets/53de36f2-3302-463f-8ee1-b0bbc294dbb7" />
 
