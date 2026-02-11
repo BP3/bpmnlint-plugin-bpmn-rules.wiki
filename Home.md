@@ -22,6 +22,11 @@ We have sub-divided the rules into the following categories
 - [Miscellaneous](#miscellaneous)
 
 ## Validating names
+While every BPMN element has a unique technical ID, several global elements, such as Errors, Escalations, Messages, and Signals - rely on a readable Name for identification during execution. The Camunda Modeler frequently populates these name fields with a placeholder identifier that matches the auto-generated ID (e.g., `Error_0h09e3l`).
+
+If these names are left as defaults, it becomes significantly harder for operators to manage the process in Operate. For example, an incident log showing a failure named `Error_16pj7t5` provides no business context, whereas a name like `InvalidCreditCard` allows for immediate troubleshooting.
+
+The following rules ensure these critical communication elements are given significant, manually defined names to improve process visibility and maintainability.
 
 - [`error-with-default-name`](error%E2%80%90with%E2%80%90default%E2%80%90name)
 - [`escalation-with-default-name`](escalation%E2%80%90with%E2%80%90default%E2%80%90name)
