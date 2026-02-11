@@ -1,4 +1,4 @@
-This rule ensures that the `bpmn:Event` element is assigned a meaningful Id instead of using the default provided by the modeler (e.g. `Event_1490aig`).
+This rule ensures that the `bpmn:Event` element is assigned a meaningful Id instead of using a placeholder identifier provided by the modeler (e.g. `Event_1490aig`).
 
 This rule also works for the following event types
 
