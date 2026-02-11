@@ -1,5 +1,4 @@
-This rule ensures that `bpmn:Activity` and `bpmn:Gateway` elements are assigned meaningful, significant IDs instead of using the default auto-generated hash provided by the modeler.
-
+This rule ensures that `bpmn:Activity` and `bpmn:Gateway` elements are assigned meaningful, significant IDs instead of using a Camunda-generated ID.
 
 ## Ruleset(s)
 
