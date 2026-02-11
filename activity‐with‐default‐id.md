@@ -1,4 +1,4 @@
-This rule ensures that the `bpmn:Activity` element is assigned a meaningful technical ID instead of using a placeholder identifier provided by the modeler (e.g. `Activity_1w64wtr`).
+This rule ensures that the `bpmn:Activity` element is assigned a meaningful technical ID instead of using a Camunda-generated ID (e.g. `Activity_1w64wtr`).
 
 <img width="492" height="151" src="https://github.com/user-attachments/assets/3dcf1aac-136a-49e0-8aca-82ada18b5e1b" />
 
