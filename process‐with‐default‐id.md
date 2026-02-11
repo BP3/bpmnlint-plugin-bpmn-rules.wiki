@@ -1,4 +1,4 @@
-This rule ensures that the `bpmn:Process` element is assigned a meaningful technical ID (e.g. `ReviewRequest_Process` or `Process_RequestReview`) instead of using the auto-generated hash provided by the modeler (e.g. `Process_1s1qrpb`).
+This rule ensures that the `bpmn:Process` element is assigned a meaningful technical ID (e.g. `ReviewRequest_Process` or `Process_RequestReview`) instead of using a Camunda-generated ID (e.g. `Process_1s1qrpb`).
 
 <img width="945" height="263" src="https://github.com/user-attachments/assets/120bbf41-8ddc-4e0f-b1a4-7a3c657dc2a3" />
 
