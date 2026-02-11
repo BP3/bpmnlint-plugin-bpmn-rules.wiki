@@ -11,26 +11,26 @@ The table below gives an illustration of how the levels are set for the individu
 
 ### Illustration
 
-| Rule                                        | `recommended`     | `strict`   |
-|---------------------------------------------|-------------------|------------|
-| activity-with-default-id                    | warn              | error      |
-| activity-without-type                       | info              | info       |
-| artifact-with-default-id                    | off               | off        |
-| error-with-default-name                     | warn              | error      |
-| escalation-with-default-name                | info              | warn       |
-| event-with-default-id                       | info              | warn       |
-| exclusive-gateway-has-default-flow          | info              | warn       |
-| gateway-with-default-id                     | info              | warn       |
-| inclusive-gateway-with-default-id           | info              | warn       |
-| lane-with-default-id                        | off               | info       |
-| message-flow-with-default-id                | info              | info       |
-| message-with-default-name                   | warn              | error      |
-| no-job-worker-user-task-implementation-type | off               | off        |
-| participant-with-default-id                 | off               | info       |
-| process-with-default-id                     | error             | error      |
-| process-with-empty-name                     | info              | error      |
-| sequence-flow-with-default-id               | off               | info       |
-| signal-with-default-name                    | info              | warn       |
-| subprocess-with-default-id                  | info              | warn       |
-| user-task-without-assignment-details        | warn              | error      |
-| variable-name-with-invalid-character        | warn              | error      |
+| Rule                                        | `recommended`     | `strict`   | Status/ Note |
+|---------------------------------------------|-------------------|------------|--------------|
+| activity-with-default-id                    | warn              | error      |              |
+| activity-without-type                       | info              | info       |              |
+| artifact-with-default-id                    | off               | off        | Deprecated   |
+| error-with-default-name                     | warn              | error      |              |
+| escalation-with-default-name                | info              | warn       |              |
+| event-with-default-id                       | info              | warn       |              |
+| exclusive-gateway-has-default-flow          | info              | warn       |              |
+| gateway-with-default-id                     | info              | warn       |              |
+| inclusive-gateway-with-default-id           | info              | warn       |              |
+| lane-with-default-id                        | off               | info       |              |
+| message-flow-with-default-id                | info              | info       |              |
+| message-with-default-name                   | warn              | error      |              |
+| no-job-worker-user-task-implementation-type | off               | off        | v8.5+ Change |
+| participant-with-default-id                 | off               | info       |              |
+| process-with-default-id                     | error             | error      |              |
+| process-with-empty-name                     | info              | error      |              |
+| sequence-flow-with-default-id               | off               | info       |              |
+| signal-with-default-name                    | info              | warn       |              |
+| subprocess-with-default-id                  | info              | warn       |              |
+| user-task-without-assignment-details        | warn              | error      | v8.8 Change  |
+| variable-name-with-invalid-character        | warn              | error      |              |
