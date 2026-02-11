@@ -1,4 +1,4 @@
-This rule ensures that the `bpmn:Lane` element is assigned a meaningful technical ID instead of using a placeholder identifier provided by the modeler (e.g. `Lane_09cnnha`).
+This rule ensures that the `bpmn:Lane` element is assigned a meaningful technical ID instead of using a a Camunda-generated ID (e.g. `Lane_09cnnha`).
 
 <img width="833" height="263" src="https://github.com/user-attachments/assets/6258416f-8caa-4572-a13e-fc7b2a156989" />
 
