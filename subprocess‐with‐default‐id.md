@@ -1,4 +1,4 @@
-This rule ensures that the `bpmn:SubProcess` element is assigned a meaningful technical ID instead of using the auto-generated hash provided by the modeler (e.g. `Activity_07xqy0u`).
+This rule ensures that the `bpmn:SubProcess` element is assigned a meaningful technical ID instead of using ta Camunda-generated ID (e.g. `Activity_07xqy0u`).
 
 <img width="1049" height="286" src="https://github.com/user-attachments/assets/a84a434f-5497-4f2f-8ab7-cd4dd20d9a33" />
 
