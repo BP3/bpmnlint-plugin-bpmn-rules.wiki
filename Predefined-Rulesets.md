@@ -1,7 +1,7 @@
 Individually configuring the rules is relatively onerous when getting started.
 So, to facilitate new users a number of predefined rulesets are provided. 
 
-Each ruleset lists both the recommended rules and the level at which they should report, e.g. `error`, `warn`, `info` or `off` to disable the rule altogether.
+Each ruleset expresses which rules and the level at which they should report, e.g. `error`, `warn`, `info` or `off` to disable the rule altogether. This package has the following pre-defined rulesets
 
 1. `all` - all rules included, really only defined for internal/testing purposes - not meant for users 
 1. `recommended` - not too strict and therefore not too noisy - to get you started
