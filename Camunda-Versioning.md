@@ -1,5 +1,5 @@
 ### Overview
-The plugin provides Camunda-specific versioned configurations (e.g., camunda-8-7, camunda-8-8). These allow you to lint your BPMN processes against the specific constraints of the Camunda platform version you are targeting. 
+The plugin provides rulesets that are specific to Camunda versions (e.g., camunda-8-7, camunda-8-8). These allow you to lint your BPMN processes against the specific constraints of the Camunda platform version you are targeting. 
 
 ### How it Works
 The configurations use a structured, evolutionary approach to manage rules:
