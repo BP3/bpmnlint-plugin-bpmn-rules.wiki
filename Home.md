@@ -65,7 +65,7 @@ individual rules for each element type so that you can apply them in the way(s) 
 
 ### Deprecated
 
-- [`artifact-with-default-id`](artifact%E2%80%90with%E2%80%90default%E2%80%90id) - Unapproved
+- [`artifact-with-default-id`](artifact%E2%80%90with%E2%80%90default%E2%80%90id)
 
 ## Validating connections
 
