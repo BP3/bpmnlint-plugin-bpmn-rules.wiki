@@ -24,7 +24,7 @@ Versions allow us to precisely adjust rule severity as the platform evolves, par
 ### Usage
 To target a specific version, add it to your `.bpmnlintrc` file.
 
-**Using the Latest Version(camunda-8-8):**
+**Using the Latest Version:**
 ```JSON
 {
   "extends": [
