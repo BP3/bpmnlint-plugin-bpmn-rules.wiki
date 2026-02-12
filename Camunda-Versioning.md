@@ -7,7 +7,7 @@ The configurations use a structured, evolutionary approach to manage rules:
 * The Chain: Versions follow the platform's actual release evolution. Rules are inherited and modified in a progression:
 `8.5` $\rightarrow$ `8.6` $\rightarrow$ `8.7` $\rightarrow$ `8.8`.
 * Implementation: The code uses a `ruleArrays` object to manage these sets. By using the JavaScript spread operator (`...`) and `.filter()`, we ensure that each version builds directly on the logic of the previous one while applying specific overrides.
-* The Alias: The standard `recommended` and `strict` configurations are automatically aliased to the latest version.
+* The Alias: The standard `recommended` and `strict` configurations are aliases for the latest version.
 
 ### Version-Specific Behavior 
 Versions allow us to precisely adjust rule severity as the platform evolves, particularly for migration paths:
