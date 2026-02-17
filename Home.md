@@ -2,7 +2,7 @@
 
 ## For Users
 
-- [Getting Started](Recommended-.bpmnlintrc-settings-for-getting-started)
+- [Getting Started](Getting-Started)
   - [Predefined rulesets](Predefined-Rulesets)
   - [Advanced rule selection](Advanced-settings-for-.bpmnlintrc-file)
   - [Camunda Versioning](Camunda-Versioning)
