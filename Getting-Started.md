@@ -24,13 +24,14 @@ Now install bpmnlint:
 # Install bpmnlint-plugin-bpmn-rules 
 ### Prerequisites 
 bpmnlint    
-Clone of [BP3/bpmnlint-plugin-bpmn-rules](https://github.com/BP3/bpmnlint-plugin-bpmn-rules) repo
 
 ## Instructions
 
+Clone [BP3/bpmnlint-plugin-bpmn-rules](https://github.com/BP3/bpmnlint-plugin-bpmn-rules) repo to your working directory.
+
 Install bpmnlint-plugin-bpmn-rules:
 
-    npm install **path_to_bmpnlint-plugin-bpmn-rules** 
+    npm install **path_to_bmpnlint-plugin-bpmn-rules_repo** 
 
 For example, this path may look like `/Users/username/Projects/bpmnlint-plugin-bpmn-rules`
 
