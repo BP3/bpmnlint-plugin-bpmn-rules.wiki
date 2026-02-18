@@ -19,11 +19,35 @@ Now install bpmnlint:
 
     npm install -g bpmnlint 
 
+
+
 # Install bpmnlint-plugin-bpmn-rules 
 ### Prerequisites 
-bpmnlint
+bpmnlint    
+Clone of [BP3/bpmnlint-plugin-bpmn-rules](https://github.com/BP3/bpmnlint-plugin-bpmn-rules) repo
 
 ## Instructions
+
 Install bpmnlint-plugin-bpmn-rules:
 
-    npm install @bp3global/bpmnlint-plugin-bpmn-rules 
+    npm install **path_to_bmpnlint-plugin-bpmn-rules** 
+
+For example, this path may look like `/Users/username/Projects/bpmnlint-plugin-bpmn-rules`
+
+# Running bpmnlint
+
+Your working directory requires a .bpmnlintrc file. This contains the rulesets that you can configure to include/exclude the various checks and their related warning levels.
+
+If you don't already have a .bpmnlintrc file, you can run the following to create one:
+
+    bpmnlint --init
+
+To include the BP3 plugin ruleset, you need to add the following to the .bpmnlintrc file:
+
+    {
+      "extends": [
+        "bpmnlint:recommended", 
+        "plugin:@BP3/bpmnlint-plugin-bpmn-rules/recommended"
+      ]
+    }
+
