@@ -64,19 +64,25 @@ You can include/exclude rules to further customise bpmnlint by adding `"rules":{
 
 For example:  
   
-    "rules": {
-      "fake-join": "off",
-      "global": "error",
-      "label-required": "off",
-      "no-duplicate-sequence-flows": "off",
-      "no-gateway-join-fork": "info",
-      "no-implicit-start": "info",
-      "no-implicit-end": "info",
-      "superfluous-gateway": "error",
-      "superfluous-termination": "error",
-      "@bp3global/bpmn-rules/user-task-without-assignment-details": "error",
-      "@bp3global/bpmn-rules/no-job-worker-user-task-implementation-type": "error",
-      "@bp3global/bpmn-rules/variable-name-with-invalid-character": "off"
+    {
+      "extends": [
+        "bpmnlint:recommended", 
+        "plugin:@BP3/bpmnlint-plugin-bpmn-rules/recommended"
+      ],
+      "rules": {
+        "fake-join": "off",
+        "global": "error",
+        "label-required": "off",
+        "no-duplicate-sequence-flows": "off",
+        "no-gateway-join-fork": "info",
+        "no-implicit-start": "info",
+        "no-implicit-end": "info",
+        "superfluous-gateway": "error",
+        "superfluous-termination": "error",
+        "@BP3/bpmn-rules/user-task-without-assignment-details": "error",
+        "@BP3/bpmn-rules/no-job-worker-user-task-implementation-type": "error",
+        "@BP3/bpmn-rules/variable-name-with-invalid-character": "off"
+      }
     }
 
 Each rule can be set to `off`, `info`, and `error` as required. The results will display breaches of each rule that is not set to `off` with a severity of `info` or `error` as per the settings.
