@@ -4,8 +4,14 @@ Initial `.bpmnlintrc` file
 
 ```json
 {
-  "artifact-with-default-id": "error",
-  "event-with-default-id": "off"
+  "extends": [
+    "bpmnlint:recommended",
+    "plugin:@BP3/bpmnlint-plugin-bpmn-rules/recommended"
+  ],
+  "rules": {
+    "@BP3/bpmnlint-plugin-bpmn-rules/artifact-with-default-id": "error",
+    "@BP3/bpmnlint-plugin-bpmn-rules/event-with-default-id": "off"
+  }
 }
 ```
 

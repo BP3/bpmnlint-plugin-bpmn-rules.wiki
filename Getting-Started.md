@@ -79,11 +79,13 @@ For example:
         "no-implicit-end": "info",
         "superfluous-gateway": "error",
         "superfluous-termination": "error",
-        "@BP3/bpmn-rules/user-task-without-assignment-details": "error",
-        "@BP3/bpmn-rules/no-job-worker-user-task-implementation-type": "error",
-        "@BP3/bpmn-rules/variable-name-with-invalid-character": "off"
+        "@BP3/bpmnlint-plugin-bpmn-rules/user-task-without-assignment-details": "error",
+        "@BP3/bpmnlint-plugin-bpmn-rules/no-job-worker-user-task-implementation-type": "error",
+        "@BP3/bpmnlint-plugin-bpmn-rules/variable-name-with-invalid-character": "off"
       }
     }
 
 Each rule can be set to `off`, `info`, and `error` as required. The results will display breaches of each rule that is not set to `off` with a severity of `info` or `error` as per the settings.
+
+**Important:** rules built into bpmnlint (such as `fake-join` above) are referenced by their bare name, but every rule from this plugin must be written with its full prefix, `@BP3/bpmnlint-plugin-bpmn-rules/<rule-name>`, even though the plugin is already included via `extends`. bpmnlint also accepts the shorthand `@BP3/bpmn-rules/<rule-name>`, but this wiki uses the full form throughout. Without the prefix, bpmnlint looks for a core rule of that name and fails with `cannot resolve rule`. The scope is case-sensitive: it must be `@BP3`, not `@bp3`.
      

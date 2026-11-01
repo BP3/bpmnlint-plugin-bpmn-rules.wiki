@@ -9,7 +9,8 @@ This rule ensures that the `bpmn:Participant` element is assigned a meaningful t
 | `8.5`          | `off`       | `info` |
 | `8.6`          | `off`       | `info` |
 | `8.7`          | `off`       | `info` |
-| `8.8`(default) | `off`       | `info` |
+| `8.8`          | `off`       | `info` |
+| `8.9`(default) | `off`       | `info` |
 
 ### Code example that will trigger the rule
 ```XML

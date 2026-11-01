@@ -81,3 +81,4 @@ individual rules for each element type so that you can apply them in the way(s) 
 ## Miscellaneous
 
 - [`variable-name-with-invalid-character`](variable%E2%80%90name%E2%80%90with%E2%80%90invalid%E2%80%90character)
+- [`version-tag-not-set`](version%E2%80%90tag%E2%80%90not%E2%80%90set) (off by default)

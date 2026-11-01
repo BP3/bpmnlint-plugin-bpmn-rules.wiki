@@ -20,7 +20,8 @@ This rule ensures that the `bpmn:error` element has a manually defined and signi
 | `8.5`          | `warn`      | `error` |
 | `8.6`          | `warn`      | `error` |
 | `8.7`          | `warn`      | `error` |
-| `8.8`(default) | `warn`      | `error` |
+| `8.8`          | `warn`      | `error` |
+| `8.9`(default) | `warn`      | `error` |
 
 ### Code example that will trigger the rule
 ```XML

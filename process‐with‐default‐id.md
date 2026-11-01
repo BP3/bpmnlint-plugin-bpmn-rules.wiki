@@ -11,7 +11,8 @@ This rule ensures that the `bpmn:Process` element is assigned a meaningful techn
 | `8.5`          | `error`     | `error` |       |
 | `8.6`          | `error`     | `error` |       |
 | `8.7`          | `error`     | `error` |       |
-| `8.8`(default) | `error`     | `error` | BP3 _strongly_ recommends against using default IDs for processes |
+| `8.8`          | `error`     | `error` |       |
+| `8.9`(default) | `error`     | `error` | BP3 _strongly_ recommends against using default IDs for processes |
 
 ### Code example that will trigger the rule
 ```XML

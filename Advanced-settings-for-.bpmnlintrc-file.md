@@ -2,8 +2,14 @@ Advanced .bpmnlintrc file
 
 ```json
 {
-  "artifact-with-default-id": "off",
-  "event-with-default-id": "info"
+  "extends": [
+    "bpmnlint:recommended",
+    "plugin:@BP3/bpmnlint-plugin-bpmn-rules/recommended"
+  ],
+  "rules": {
+    "@BP3/bpmnlint-plugin-bpmn-rules/artifact-with-default-id": "off",
+    "@BP3/bpmnlint-plugin-bpmn-rules/event-with-default-id": "info"
+  }
 }
 ```
 
