@@ -126,3 +126,35 @@ verifyRule(__filename, {
   ],
 });
 ```
+
+## Rules that read Zeebe extension elements
+
+A rule that looks at Zeebe extension elements (`zeebe:ioMapping`, `zeebe:userTask`, `zeebe:versionTag`, ...) must work whether or not the BPMN was parsed with the Zeebe moddle descriptor (see [How to write new rules](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/How-to-write-new-rules)). To test both, use `parseBothWays()` from `./helper` in place of `createModdle()`:
+
+```javascript
+const { verifyRule, generateFragment, parseBothWays } = require('./helper');
+
+verifyRule(__filename, {
+  valid: [
+    {
+      name: '<name the valid test>',
+      moddleElement: parseBothWays(
+        generateFragment(
+          `<bpmn:serviceTask id="Task_1">
+             <bpmn:extensionElements>
+               <zeebe:ioMapping>
+                 <zeebe:input source="=a" target="validName" />
+               </zeebe:ioMapping>
+             </bpmn:extensionElements>
+           </bpmn:serviceTask>`
+        )
+      ),
+    },
+  ],
+  invalid: [
+    // same shape, with a report
+  ],
+});
+```
+
+`verifyRule` runs each `parseBothWays()` test case twice, with ` (without Zeebe descriptor)` and ` (with Zeebe descriptor)` added to its name, and both runs must pass. You don't need to import `createModdle` in a spec that only uses `parseBothWays()`.

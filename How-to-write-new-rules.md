@@ -36,9 +36,50 @@ When writing your logic, keep these principles in mind:
 
 - Check Attributes: Access properties directly from the `node` object (e.g., `node.name`, `node.id`, `node.default`).
 
-- Extension Elements (aka Zeebe Extensions): For Camunda-specific properties (like Zeebe assignments), iterate through `node.extensionElements.values`.
+- Extension Elements (aka Zeebe Extensions): For Camunda-specific properties (like Zeebe assignments), iterate through `node.extensionElements.values`. Identify each one with `isZeebe()` from `rules/helper.js`, **not** `is()` (see below).
 
-[Joe] Do we want to provide an example?
+### Zeebe extension elements
+
+How Zeebe extension elements look to a rule depends on how the BPMN was parsed, and rules must handle both:
+
+| | Parsed **without** the Zeebe moddle descriptor (e.g. plain `bpmnlint` CLI) | Parsed **with** it (e.g. Camunda Modeler, camunda-lint) |
+|-|-|-|
+| Element type | Raw XML tag name, e.g. `zeebe:ioMapping` | Real type, e.g. `zeebe:IoMapping` |
+| `zeebe:ioMapping` inputs/outputs | Untyped elements in `$children` | `inputParameters` / `outputParameters` |
+| Attributes (`target`, `value`, `assignee`, ...) | Same in both | Same in both |
+
+`is(element, 'zeebe:IoMapping')` only matches the second case, so a rule written with `is()` silently reports nothing in the other one. `rules/helper.js` provides two helpers that work for both:
+
+- `isZeebe(element, 'zeebe:Type')` compares the type case-insensitively.
+- `getIoMappingParameters(ioMapping)` returns `{ inputs, outputs }`, whichever way the io-mapping was parsed.
+
+```JavaScript
+const { is } = require('bpmnlint-utils');
+const { isZeebe, getIoMappingParameters } = require('./helper');
+
+module.exports = function () {
+  function check(node, reporter) {
+    if (!is(node, 'bpmn:ServiceTask')) return;
+
+    const values = (node.extensionElements && node.extensionElements.values) || [];
+    values.forEach((extension) => {
+      if (isZeebe(extension, 'zeebe:IoMapping')) {
+        const { inputs, outputs } = getIoMappingParameters(extension);
+        inputs.forEach((input) => {
+          // check input.target, input.source ...
+        });
+      } else if (isZeebe(extension, 'zeebe:TaskDefinition')) {
+        // check extension.type, extension.retries ...
+      }
+    });
+  }
+  return { check };
+};
+```
+
+`is()` and `isAny()` are still right for the BPMN elements themselves (`bpmn:...`), since those are always typed.
+
+Tests for rules like this should run against both parses: see [How to write tests for rules](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/How-to-write-tests-for-rules).
 
 ## 3. Testing Rules
 See [How to write tests for rules](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/wiki/How-to-write-tests-for-rules)
