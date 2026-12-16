@@ -14,7 +14,8 @@ If you're happy that your implementation is correct and complete, please feel fr
 | `8.6`          | `info`      | `info`  |
 | `8.7`          | `info`      | `info`  |
 | `8.8`          | `info`      | `info`  |
-| `8.9`(default) | `info`      | `info`  |
+| `8.9`          | `info`      | `info`  |
+| `8.10`(default) | `info`      | `info`  |
 
 ### Code example that will trigger the rule
 ```XML

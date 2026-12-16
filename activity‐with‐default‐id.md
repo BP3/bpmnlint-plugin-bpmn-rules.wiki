@@ -11,7 +11,8 @@ This rule ensures that the `bpmn:Activity` element is assigned a meaningful tech
 | `8.6`          | `warn`      | `error` |
 | `8.7`          | `warn`      | `error` |
 | `8.8`          | `warn`      | `error` |
-| `8.9`(default) | `warn`      | `error` |
+| `8.9`          | `warn`      | `error` |
+| `8.10`(default) | `warn`      | `error` |
 
 ### Code example that will trigger the rule
 ```XML

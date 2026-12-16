@@ -10,7 +10,8 @@ This rule ensures that the `bpmn:SubProcess` element is assigned a meaningful te
 | `8.6`          | `info`      | `warn` |
 | `8.7`          | `info`      | `warn` |
 | `8.8`          | `info`      | `warn` |
-| `8.9`(default) | `info`      | `warn` |
+| `8.9`          | `info`      | `warn` |
+| `8.10`(default) | `info`      | `warn` |
 
 ### Code example that will trigger the rule
 ```XML

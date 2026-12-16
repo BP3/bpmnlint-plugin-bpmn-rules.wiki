@@ -7,9 +7,9 @@ Each ruleset expresses which rules and the level at which they should report, e.
 1. `recommended` - not too strict and therefore not too noisy - to get you started
 1. `strict` - more like what regular users should feel comfortable with
 
-By default it is assumed that you are on the most recent version of Camunda, currently 8.9: `recommended` and `strict` are the same as `camunda-8-9-recommended` and `camunda-8-9-strict`. If you are not on the most recent version then look at [Camunda Versioning](Camunda-Versioning) to tailor the rules that are applied to your version of Camunda.
+By default it is assumed that you are on the most recent version of Camunda, currently 8.10: `recommended` and `strict` are the same as `camunda-8-10-recommended` and `camunda-8-10-strict`. If you are not on the most recent version then look at [Camunda Versioning](Camunda-Versioning) to tailor the rules that are applied to your version of Camunda.
 
-The table below gives an illustration of how the levels are set for the individual rulesets on Camunda 8.9. For the current levels you should check the contents of the [index.js](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/blob/main/index.js) file in the main repo.
+The table below gives an illustration of how the levels are set for the individual rulesets on Camunda 8.10. For the current levels you should check the contents of the [index.js](https://github.com/BP3/bpmnlint-plugin-bpmn-rules/blob/main/index.js) file in the main repo.
 
 ### Illustration
 

@@ -8,7 +8,8 @@ This rule ensures that `bpmn:Activity` and `bpmn:Gateway` elements are assigned 
 | `8.6`          | `off`       | `off`  |
 | `8.7`          | `off`       | `off`  |
 | `8.8`          | `off`       | `off`  |
-| `8.9`(default) | `off`       | `off`  |
+| `8.9`          | `off`       | `off`  |
+| `8.10`(default) | `off`       | `off`  |
 
 ### Code example that will trigger the rule
 ```XML

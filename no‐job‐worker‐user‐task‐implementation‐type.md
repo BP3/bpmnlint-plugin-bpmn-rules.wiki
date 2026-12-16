@@ -18,7 +18,8 @@ For details of rulesets see [Predefined rulesets](Predefined-Rulesets).
 | `8.6`          | `warn`      | `warn` |
 | `8.7`          | `error`     | `error` |
 | `8.8`          | `error`     | `error` |
-| `8.9`(default) | `error`     | `error` |
+| `8.9`          | `error`     | `error` |
+| `8.10`(default) | `error`     | `error` |
 
 ### Code example that will trigger the rule
 ```XML

@@ -12,7 +12,8 @@ BP3 does not believe that it is necessary, nor in most cases useful, to name seq
 | `8.6`          | `off`       | `info` |
 | `8.7`          | `off`       | `info` |
 | `8.8`          | `off`       | `info` |
-| `8.9`(default) | `off`       | `info` |
+| `8.9`          | `off`       | `info` |
+| `8.10`(default) | `off`       | `info` |
 
 ### Code example that will trigger the rule
 ```XML

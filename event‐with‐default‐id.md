@@ -19,7 +19,8 @@ This rule also works for the following event types
 | `8.6`          | `info`      | `warn` |
 | `8.7`          | `info`      | `warn` |
 | `8.8`          | `info`      | `warn` |
-| `8.9`(default) | `info`      | `warn` |
+| `8.9`          | `info`      | `warn` |
+| `8.10`(default) | `info`      | `warn` |
 
 ### Code example that will trigger the rule
 ```XML

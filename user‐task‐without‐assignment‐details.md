@@ -9,7 +9,8 @@ It is not required for all these fields to be populated every time, it's valid t
 | `8.6`          | `warn`      | `error` |
 | `8.7`          | `warn`      | `error` |
 | `8.8`          | `off`       | `off`   |
-| `8.9`(default) | `off`       | `off`   |
+| `8.9`          | `off`       | `off`   |
+| `8.10`(default) | `off`       | `off`   |
 
 ### Code example that will trigger the rule
 ```XML

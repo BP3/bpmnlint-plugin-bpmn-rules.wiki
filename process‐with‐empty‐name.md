@@ -10,7 +10,8 @@ The process name is the human-readable label assigned to a BPMN workflow. By def
 | `8.6`          | `info`      | `error` |
 | `8.7`          | `info`      | `error` |
 | `8.8`          | `info`      | `error` |
-| `8.9`(default) | `info`      | `error` |
+| `8.9`          | `info`      | `error` |
+| `8.10`(default) | `info`      | `error` |
 
 ### Code example that will trigger the rule
 ```XML

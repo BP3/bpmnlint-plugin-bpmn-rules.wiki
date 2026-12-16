@@ -10,7 +10,8 @@ This rule ensures that the `bpmn:Gateway` element is assigned a meaningful techn
 | `8.6`          | `info`      | `warn` |
 | `8.7`          | `info`      | `warn` |
 | `8.8`          | `info`      | `warn` |
-| `8.9`(default) | `info`      | `warn` |
+| `8.9`          | `info`      | `warn` |
+| `8.10`(default) | `info`      | `warn` |
 
 ### Code example that will trigger the rule
 ```XML
